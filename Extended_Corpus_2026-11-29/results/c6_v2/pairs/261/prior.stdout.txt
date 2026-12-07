@@ -1,0 +1,26 @@
+**********   QUERY   ********
+P_1 \WEDGE D_2
+********  RESULTS   *********
+*********** Statistics from Z3 ************* 
+(:datatype-accessor-ax  5
+ :datatype-occurs-check 5
+ :final-checks          1
+ :max-memory            2.32
+ :memory                2.06
+ :num-allocs            135978.00
+ :rlimit-count          81)
+SATISFIABLE
+<-----  MODEL 1 with Function Interpretations .... 
+(declare-fun |urn:corp:env:legal-basis| () (Array string_sort Bool)) --(Interpreted as)--> [true -> true, else -> true]
+That is : urn:corp:env:legal-basis = [true]
+(declare-fun |urn:corp:resource:under-legal-hold| () (Array string_sort Bool)) --(Interpreted as)--> [true -> true, else -> true]
+That is : urn:corp:resource:under-legal-hold = [true]
+(declare-fun |urn:corp:resource:record-type| () (Array string_sort Bool)) --(Interpreted as)--> [major-incident-report -> true, cdd-record -> true, else -> true]
+That is : urn:corp:resource:record-type = [major-incident-report, cdd-record]
+(declare-fun |urn:oasis:names:tc:xacml:1.0:action:action-id|
+             ()
+             (Array string_sort Bool)) --(Interpreted as)--> [erase -> true, transmit -> true, else -> true]
+That is : urn:oasis:names:tc:xacml:1.0:action:action-id = [erase, transmit]
+------>
+Solving Time: 40.0 
+Memory: 2MB

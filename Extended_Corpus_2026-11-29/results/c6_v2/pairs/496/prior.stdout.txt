@@ -1,0 +1,28 @@
+**********   QUERY   ********
+P_1 \WEDGE D_2
+********  RESULTS   *********
+*********** Statistics from Z3 ************* 
+(:datatype-accessor-ax  6
+ :datatype-occurs-check 6
+ :final-checks          1
+ :max-memory            2.32
+ :memory                2.07
+ :num-allocs            138336.00
+ :rlimit-count          97)
+SATISFIABLE
+<-----  MODEL 1 with Function Interpretations .... 
+(declare-fun |urn:corp:env:sca-exemption| () (Array string_sort Bool)) --(Interpreted as)--> [false -> true, else -> true]
+That is : urn:corp:env:sca-exemption = [false]
+(declare-fun |urn:corp:resource:contains-pii| () (Array string_sort Bool)) --(Interpreted as)--> [true -> true, else -> true]
+That is : urn:corp:resource:contains-pii = [true]
+(declare-fun |urn:corp:resource:record-type| () (Array string_sort Bool)) --(Interpreted as)--> [wire-transfer-record -> true, low-value-payment -> true, else -> true]
+That is : urn:corp:resource:record-type = [wire-transfer-record, low-value-payment]
+(declare-fun |urn:corp:env:sole-factor| () (Array string_sort Bool)) --(Interpreted as)--> [true -> true, else -> true]
+That is : urn:corp:env:sole-factor = [true]
+(declare-fun |urn:oasis:names:tc:xacml:1.0:action:action-id|
+             ()
+             (Array string_sort Bool)) --(Interpreted as)--> [initiate-payment -> true, erase -> true, else -> true]
+That is : urn:oasis:names:tc:xacml:1.0:action:action-id = [initiate-payment, erase]
+------>
+Solving Time: 22.0 
+Memory: 2MB

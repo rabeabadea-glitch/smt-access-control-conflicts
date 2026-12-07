@@ -1,0 +1,28 @@
+**********   QUERY   ********
+P_1 \WEDGE D_2
+********  RESULTS   *********
+*********** Statistics from Z3 ************* 
+(:datatype-accessor-ax  7
+ :datatype-occurs-check 7
+ :final-checks          1
+ :max-memory            2.32
+ :memory                2.06
+ :num-allocs            139762.00
+ :rlimit-count          89)
+SATISFIABLE
+<-----  MODEL 1 with Function Interpretations .... 
+(declare-fun |urn:corp:env:legitimate-need| () (Array string_sort Bool)) --(Interpreted as)--> [false -> true, else -> true]
+That is : urn:corp:env:legitimate-need = [false]
+(declare-fun |urn:corp:resource:contains-pii| () (Array string_sort Bool)) --(Interpreted as)--> [true -> true, else -> true]
+That is : urn:corp:resource:contains-pii = [true]
+(declare-fun |urn:corp:resource:record-type| () (Array string_sort Bool)) --(Interpreted as)--> [payment-card-record -> true, customer-file -> true, else -> true]
+That is : urn:corp:resource:record-type = [payment-card-record, customer-file]
+(declare-fun |urn:corp:subject:role| () (Array string_sort Bool)) --(Interpreted as)--> [data-subject -> true, else -> true]
+That is : urn:corp:subject:role = [data-subject]
+(declare-fun |urn:oasis:names:tc:xacml:1.0:action:action-id|
+             ()
+             (Array string_sort Bool)) --(Interpreted as)--> [display-full-pan -> true, read -> true, else -> true]
+That is : urn:oasis:names:tc:xacml:1.0:action:action-id = [display-full-pan, read]
+------>
+Solving Time: 26.0 
+Memory: 2MB

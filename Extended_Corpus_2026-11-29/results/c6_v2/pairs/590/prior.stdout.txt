@@ -1,0 +1,25 @@
+**********   QUERY   ********
+P_1 \WEDGE D_2
+********  RESULTS   *********
+*********** Statistics from Z3 ************* 
+(:assert-upper          1
+ :datatype-accessor-ax  4
+ :datatype-occurs-check 4
+ :final-checks          1
+ :max-memory            2.32
+ :memory                2.06
+ :num-allocs            133231.00
+ :rlimit-count          81)
+SATISFIABLE
+<-----  MODEL 1 with Function Interpretations .... 
+(declare-fun |urn:corp:resource:retention-age-years| () Int) --(Interpreted as)--> 0
+That is : urn:corp:resource:retention-age-years = 0
+(declare-fun |urn:corp:resource:record-type| () (Array string_sort Bool)) --(Interpreted as)--> [transaction-record -> true, significant-incident-notification -> true, else -> true]
+That is : urn:corp:resource:record-type = [transaction-record, significant-incident-notification]
+(declare-fun |urn:oasis:names:tc:xacml:1.0:action:action-id|
+             ()
+             (Array string_sort Bool)) --(Interpreted as)--> [erase -> true, transmit -> true, else -> true]
+That is : urn:oasis:names:tc:xacml:1.0:action:action-id = [erase, transmit]
+------>
+Solving Time: 26.0 
+Memory: 2MB

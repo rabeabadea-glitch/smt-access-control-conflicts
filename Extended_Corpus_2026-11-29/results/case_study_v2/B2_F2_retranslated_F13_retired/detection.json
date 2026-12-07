@@ -1,0 +1,6664 @@
+{
+  "label": "CONFLICTS_PRESENT",
+  "screening": "exhaustive",
+  "validity": {
+    "status": "SAT",
+    "reason": "",
+    "elapsed_ms": 26.68420000009064,
+    "witness": {
+      "action": "display-full-pan",
+      "record_type": "account-data",
+      "contains_pii": "true",
+      "legal_hold": "false",
+      "role": "account-holder",
+      "str_flag": "false",
+      "documented_purpose": "false",
+      "retention_age_years": 1,
+      "legal_basis": "false",
+      "legitimate_need": "false",
+      "password_age_days": 89,
+      "sole_factor": "false",
+      "compromise_evidence": "false",
+      "sca_exemption": "false",
+      "qwac_valid": "false"
+    }
+  },
+  "eligible_pairs": 584,
+  "checked_pairs": 584,
+  "discarded_pairs": [],
+  "results": [
+    {
+      "status": "SAT",
+      "reason": "",
+      "elapsed_ms": 20.354399999632733,
+      "witness": {
+        "action": "erase",
+        "record_type": "transaction-record",
+        "contains_pii": "true",
+        "legal_hold": "false",
+        "role": "account-holder",
+        "str_flag": "false",
+        "documented_purpose": "false",
+        "retention_age_years": 1,
+        "legal_basis": "false",
+        "legitimate_need": "false",
+        "password_age_days": 89,
+        "sole_factor": "false",
+        "compromise_evidence": "false",
+        "sca_exemption": "false",
+        "qwac_valid": "false"
+      },
+      "pair": [
+        "GDPR-17-erase-ungoverned",
+        "AMLD-40-retain-txn"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 14.992399999755435,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-ungoverned",
+        "AMLD-40-retain-cdd-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.58449999942968,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-ungoverned",
+        "AMLD-39-tipping-off"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.028999999340158,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-ungoverned",
+        "AMLD-39-tipping-off-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 29.10650000012538,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-ungoverned",
+        "PCI-3-3-mask-pan"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.621800000502844,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-ungoverned",
+        "PCI-3-3-mask-pan-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 25.31529999941995,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-ungoverned",
+        "NIST-63B-no-forced-rotation-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.76409999972384,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-ungoverned",
+        "SOX-802-retain-audit"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.498000000065076,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-ungoverned",
+        "INT-deny-guest-write-config"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.002499999463907,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-ungoverned",
+        "INT-no-customer-file-self-service"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.38870000008319,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-ungoverned",
+        "MIFID2-16-7-retain-communications"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.53560000017751,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-ungoverned",
+        "MIFID2-16-6-retain-orders-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 14.274099999965983,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-ungoverned",
+        "PSD2-97-require-sca"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.386199999033124,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-ungoverned",
+        "PSD2-97-require-sca-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 14.653500000349595,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-ungoverned",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.458699998926022,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-ungoverned",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.527499999734573,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-ungoverned",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.346099999689613,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-ungoverned",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.470700000965735,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-ungoverned",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.90029999979015,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-governed",
+        "AMLD-40-retain-txn"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.13230000132171,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-governed",
+        "AMLD-40-retain-cdd-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.233699999560486,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-governed",
+        "AMLD-39-tipping-off"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.8257000008889,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-governed",
+        "AMLD-39-tipping-off-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.32479999959469,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-governed",
+        "PCI-3-3-mask-pan"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 26.116400000319118,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-governed",
+        "PCI-3-3-mask-pan-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.303200000038487,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-governed",
+        "NIST-63B-no-forced-rotation-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.67079999910493,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-governed",
+        "SOX-802-retain-audit"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 34.78689999974449,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-governed",
+        "INT-deny-guest-write-config"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 27.461100000437,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-governed",
+        "INT-no-customer-file-self-service"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 30.019499999980326,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-governed",
+        "MIFID2-16-7-retain-communications"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 35.006000000066706,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-governed",
+        "MIFID2-16-6-retain-orders-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.32839999931457,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-governed",
+        "PSD2-97-require-sca"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.085099999661907,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-governed",
+        "PSD2-97-require-sca-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 30.126499999823864,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-governed",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 25.174099999276223,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-governed",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.337399999742047,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-governed",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.366699999314733,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-governed",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.409099999596947,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-governed",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 26.30900000076508,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-ungoverned",
+        "AMLD-40-retain-txn"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.361499999533407,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-ungoverned",
+        "AMLD-40-retain-cdd-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "SAT",
+      "reason": "",
+      "elapsed_ms": 25.386499999513035,
+      "witness": {
+        "action": "read",
+        "record_type": "customer-file",
+        "contains_pii": "true",
+        "legal_hold": "false",
+        "role": "data-subject",
+        "str_flag": "true",
+        "documented_purpose": "false",
+        "retention_age_years": 1,
+        "legal_basis": "false",
+        "legitimate_need": "false",
+        "password_age_days": 89,
+        "sole_factor": "false",
+        "compromise_evidence": "false",
+        "sca_exemption": "false",
+        "qwac_valid": "false"
+      },
+      "pair": [
+        "GDPR-15-subject-access-ungoverned",
+        "AMLD-39-tipping-off"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.149900001546484,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-ungoverned",
+        "AMLD-39-tipping-off-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.28139999897394,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-ungoverned",
+        "PCI-3-3-mask-pan"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.272500000530272,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-ungoverned",
+        "PCI-3-3-mask-pan-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.111599999538157,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-ungoverned",
+        "NIST-63B-no-forced-rotation-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.970600000509876,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-ungoverned",
+        "SOX-802-retain-audit"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.70649999869056,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-ungoverned",
+        "INT-deny-guest-write-config"
+      ],
+      "governed": true
+    },
+    {
+      "status": "SAT",
+      "reason": "",
+      "elapsed_ms": 34.02190000088012,
+      "witness": {
+        "action": "read",
+        "record_type": "customer-file",
+        "contains_pii": "true",
+        "legal_hold": "false",
+        "role": "data-subject",
+        "str_flag": "false",
+        "documented_purpose": "false",
+        "retention_age_years": 1,
+        "legal_basis": "false",
+        "legitimate_need": "false",
+        "password_age_days": 89,
+        "sole_factor": "false",
+        "compromise_evidence": "false",
+        "sca_exemption": "false",
+        "qwac_valid": "false"
+      },
+      "pair": [
+        "GDPR-15-subject-access-ungoverned",
+        "INT-no-customer-file-self-service"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.932399999262998,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-ungoverned",
+        "MIFID2-16-7-retain-communications"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.359300001175143,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-ungoverned",
+        "MIFID2-16-6-retain-orders-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 28.05410000109987,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-ungoverned",
+        "PSD2-97-require-sca"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 33.27700000045297,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-ungoverned",
+        "PSD2-97-require-sca-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 27.230300000155694,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-ungoverned",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 34.52389999984007,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-ungoverned",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 25.833699999566306,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-ungoverned",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.88450000055309,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-ungoverned",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 42.57099999995262,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-ungoverned",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 38.396100000682054,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-governed",
+        "AMLD-40-retain-txn"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.16430000064429,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-governed",
+        "AMLD-40-retain-cdd-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.773500001174398,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-governed",
+        "AMLD-39-tipping-off"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 30.54379999957746,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-governed",
+        "AMLD-39-tipping-off-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 29.79840000080003,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-governed",
+        "PCI-3-3-mask-pan"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.38539999941713,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-governed",
+        "PCI-3-3-mask-pan-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.17090000017197,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-governed",
+        "NIST-63B-no-forced-rotation-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.1331000005448,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-governed",
+        "SOX-802-retain-audit"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.809499999813852,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-governed",
+        "INT-deny-guest-write-config"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.90590000100201,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-governed",
+        "INT-no-customer-file-self-service"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.380700000212528,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-governed",
+        "MIFID2-16-7-retain-communications"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.67159999953583,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-governed",
+        "MIFID2-16-6-retain-orders-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 27.52650000002177,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-governed",
+        "PSD2-97-require-sca"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 33.91719999854104,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-governed",
+        "PSD2-97-require-sca-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 28.253500000573695,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-governed",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.781000000075437,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-governed",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.527900000975933,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-governed",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.178100000019185,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-governed",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.661299999730545,
+      "witness": null,
+      "pair": [
+        "GDPR-15-subject-access-governed",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.97850000084145,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "AMLD-investigator-full-pan"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.680900000821566,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "AMLD-investigator-full-pan-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.804800000201794,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "PCI-8-3-9-rotate-password-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "SAT",
+      "reason": "",
+      "elapsed_ms": 37.21700000096462,
+      "witness": {
+        "action": "log",
+        "record_type": "chd-access-event",
+        "contains_pii": "true",
+        "legal_hold": "false",
+        "role": "account-holder",
+        "str_flag": "false",
+        "documented_purpose": "false",
+        "retention_age_years": 1,
+        "legal_basis": "false",
+        "legitimate_need": "false",
+        "password_age_days": 89,
+        "sole_factor": "false",
+        "compromise_evidence": "false",
+        "sca_exemption": "false",
+        "qwac_valid": "false"
+      },
+      "pair": [
+        "GDPR-5c-minimisation",
+        "PCI-10-2-log-access"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.767600000908715,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "DORA-19-report-incident"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.77169999999751,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "DORA-19-report-incident-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.2733000011649,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "INT-hr-view-leave"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.982099999353522,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "INT-one-click-payment"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 31.02249999938067,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "INT-one-click-payment-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.332099999403,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "INT-hr-update-leave"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 26.070800000525196,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "MIFID2-compliance-review"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.853800001030322,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "PSD2-67-ais-access"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 27.399299999160576,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "PSD2-67-ais-access-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.968600000443985,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "PSD2-account-holder-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.284299998820643,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "BSA-investigator-read-wires"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 30.89670000008482,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "CCPA-105-delete-ungoverned"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 26.637500001015724,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "CCPA-105-delete-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 28.903700000228127,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "CCPA-110-right-to-know"
+      ],
+      "governed": false
+    },
+    {
+      "status": "SAT",
+      "reason": "",
+      "elapsed_ms": 35.23490000043239,
+      "witness": {
+        "action": "log",
+        "record_type": "admin-activity",
+        "contains_pii": "true",
+        "legal_hold": "false",
+        "role": "account-holder",
+        "str_flag": "false",
+        "documented_purpose": "false",
+        "retention_age_years": 1,
+        "legal_basis": "false",
+        "legitimate_need": "false",
+        "password_age_days": 89,
+        "sole_factor": "false",
+        "compromise_evidence": "false",
+        "sca_exemption": "false",
+        "qwac_valid": "false"
+      },
+      "pair": [
+        "GDPR-5c-minimisation",
+        "ISO-8-15-log-admin-activity"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.797999998554587,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "ISO-8-15-log-security-events-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.97359999991022,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.037700000510085,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.46130000053381,
+      "witness": null,
+      "pair": [
+        "GDPR-5c-minimisation",
+        "NIS2-ciso-read"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.043299999495503,
+      "witness": null,
+      "pair": [
+        "GDPR-5e-storage-purge",
+        "AMLD-40-retain-txn"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.70239999941259,
+      "witness": null,
+      "pair": [
+        "GDPR-5e-storage-purge",
+        "AMLD-40-retain-cdd-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.32910000141419,
+      "witness": null,
+      "pair": [
+        "GDPR-5e-storage-purge",
+        "AMLD-39-tipping-off"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.970599998894613,
+      "witness": null,
+      "pair": [
+        "GDPR-5e-storage-purge",
+        "AMLD-39-tipping-off-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.40730000125768,
+      "witness": null,
+      "pair": [
+        "GDPR-5e-storage-purge",
+        "PCI-3-3-mask-pan"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.950099999434315,
+      "witness": null,
+      "pair": [
+        "GDPR-5e-storage-purge",
+        "PCI-3-3-mask-pan-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 31.793899999684072,
+      "witness": null,
+      "pair": [
+        "GDPR-5e-storage-purge",
+        "NIST-63B-no-forced-rotation-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "SAT",
+      "reason": "",
+      "elapsed_ms": 33.60590000011143,
+      "witness": {
+        "action": "purge",
+        "record_type": "audit-workpaper",
+        "contains_pii": "true",
+        "legal_hold": "false",
+        "role": "account-holder",
+        "str_flag": "false",
+        "documented_purpose": "false",
+        "retention_age_years": 3,
+        "legal_basis": "false",
+        "legitimate_need": "false",
+        "password_age_days": 89,
+        "sole_factor": "false",
+        "compromise_evidence": "false",
+        "sca_exemption": "false",
+        "qwac_valid": "false"
+      },
+      "pair": [
+        "GDPR-5e-storage-purge",
+        "SOX-802-retain-audit"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.17840000007709,
+      "witness": null,
+      "pair": [
+        "GDPR-5e-storage-purge",
+        "INT-deny-guest-write-config"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 25.431899999603047,
+      "witness": null,
+      "pair": [
+        "GDPR-5e-storage-purge",
+        "INT-no-customer-file-self-service"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.987599998989026,
+      "witness": null,
+      "pair": [
+        "GDPR-5e-storage-purge",
+        "MIFID2-16-7-retain-communications"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 27.786599999672035,
+      "witness": null,
+      "pair": [
+        "GDPR-5e-storage-purge",
+        "MIFID2-16-6-retain-orders-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 27.39560000009078,
+      "witness": null,
+      "pair": [
+        "GDPR-5e-storage-purge",
+        "PSD2-97-require-sca"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 33.80920000017795,
+      "witness": null,
+      "pair": [
+        "GDPR-5e-storage-purge",
+        "PSD2-97-require-sca-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.08009999958449,
+      "witness": null,
+      "pair": [
+        "GDPR-5e-storage-purge",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.50439999968512,
+      "witness": null,
+      "pair": [
+        "GDPR-5e-storage-purge",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.97790000132227,
+      "witness": null,
+      "pair": [
+        "GDPR-5e-storage-purge",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.357700000706245,
+      "witness": null,
+      "pair": [
+        "GDPR-5e-storage-purge",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.18830000027083,
+      "witness": null,
+      "pair": [
+        "GDPR-5e-storage-purge",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.897800000355346,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "AMLD-investigator-full-pan"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.46479999969597,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "AMLD-investigator-full-pan-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.28420000008191,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "PCI-8-3-9-rotate-password-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.667700000762125,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "PCI-10-2-log-access"
+      ],
+      "governed": true
+    },
+    {
+      "status": "SAT",
+      "reason": "",
+      "elapsed_ms": 31.85019999909855,
+      "witness": {
+        "action": "transmit",
+        "record_type": "incident-report",
+        "contains_pii": "true",
+        "legal_hold": "false",
+        "role": "account-holder",
+        "str_flag": "false",
+        "documented_purpose": "false",
+        "retention_age_years": 1,
+        "legal_basis": "false",
+        "legitimate_need": "false",
+        "password_age_days": 89,
+        "sole_factor": "false",
+        "compromise_evidence": "false",
+        "sca_exemption": "false",
+        "qwac_valid": "false"
+      },
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "DORA-19-report-incident"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.118900000146823,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "DORA-19-report-incident-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 25.152299998808303,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "INT-hr-view-leave"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.16620000055991,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "INT-one-click-payment"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 25.03890000116371,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "INT-one-click-payment-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 25.39250000154425,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "INT-hr-update-leave"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.34229999865056,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "MIFID2-compliance-review"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 35.62609999971755,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "PSD2-67-ais-access"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.45630000086385,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "PSD2-67-ais-access-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 37.88969999914116,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "PSD2-account-holder-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 29.093600000123843,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "BSA-investigator-read-wires"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.39099999901373,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "CCPA-105-delete-ungoverned"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.930600000108825,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "CCPA-105-delete-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.561399999583955,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "CCPA-110-right-to-know"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 25.601899998946465,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "ISO-8-15-log-admin-activity"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.224800000913092,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "ISO-8-15-log-security-events-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "SAT",
+      "reason": "",
+      "elapsed_ms": 25.71390000048268,
+      "witness": {
+        "action": "transmit",
+        "record_type": "significant-incident-notification",
+        "contains_pii": "true",
+        "legal_hold": "false",
+        "role": "account-holder",
+        "str_flag": "false",
+        "documented_purpose": "false",
+        "retention_age_years": 1,
+        "legal_basis": "false",
+        "legitimate_need": "false",
+        "password_age_days": 89,
+        "sole_factor": "false",
+        "compromise_evidence": "false",
+        "sca_exemption": "false",
+        "qwac_valid": "false"
+      },
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.33799999926123,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.989300001223455,
+      "witness": null,
+      "pair": [
+        "GDPR-6-restrict-transfer-ungoverned",
+        "NIS2-ciso-read"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.588199999925564,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-communications-ungoverned",
+        "AMLD-40-retain-txn"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 25.50829999927373,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-communications-ungoverned",
+        "AMLD-40-retain-cdd-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 29.266700001244317,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-communications-ungoverned",
+        "AMLD-39-tipping-off"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.44449999993958,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-communications-ungoverned",
+        "AMLD-39-tipping-off-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.846200000552926,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-communications-ungoverned",
+        "PCI-3-3-mask-pan"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.550999999206397,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-communications-ungoverned",
+        "PCI-3-3-mask-pan-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.758700000238605,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-communications-ungoverned",
+        "NIST-63B-no-forced-rotation-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.33660000031523,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-communications-ungoverned",
+        "SOX-802-retain-audit"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.924499998727697,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-communications-ungoverned",
+        "INT-deny-guest-write-config"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.695800001500174,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-communications-ungoverned",
+        "INT-no-customer-file-self-service"
+      ],
+      "governed": true
+    },
+    {
+      "status": "SAT",
+      "reason": "",
+      "elapsed_ms": 29.60460000031162,
+      "witness": {
+        "action": "erase",
+        "record_type": "trade-communication",
+        "contains_pii": "true",
+        "legal_hold": "false",
+        "role": "account-holder",
+        "str_flag": "false",
+        "documented_purpose": "false",
+        "retention_age_years": 1,
+        "legal_basis": "false",
+        "legitimate_need": "false",
+        "password_age_days": 89,
+        "sole_factor": "false",
+        "compromise_evidence": "false",
+        "sca_exemption": "false",
+        "qwac_valid": "false"
+      },
+      "pair": [
+        "GDPR-17-erase-communications-ungoverned",
+        "MIFID2-16-7-retain-communications"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.281599999885657,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-communications-ungoverned",
+        "MIFID2-16-6-retain-orders-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.533099999738624,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-communications-ungoverned",
+        "PSD2-97-require-sca"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.113299998731236,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-communications-ungoverned",
+        "PSD2-97-require-sca-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.842300001575495,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-communications-ungoverned",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.108599999526632,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-communications-ungoverned",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.798700000639656,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-communications-ungoverned",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.729499998808024,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-communications-ungoverned",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 25.074900000618072,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-communications-ungoverned",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.7360000001936,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-orders-governed",
+        "AMLD-40-retain-txn"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.927000000374392,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-orders-governed",
+        "AMLD-40-retain-cdd-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.59689999866532,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-orders-governed",
+        "AMLD-39-tipping-off"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.77889999882609,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-orders-governed",
+        "AMLD-39-tipping-off-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.88749999832362,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-orders-governed",
+        "PCI-3-3-mask-pan"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.807100001344224,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-orders-governed",
+        "PCI-3-3-mask-pan-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.588699999279925,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-orders-governed",
+        "NIST-63B-no-forced-rotation-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.730399999796646,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-orders-governed",
+        "SOX-802-retain-audit"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.13509999960661,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-orders-governed",
+        "INT-deny-guest-write-config"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.0014999993291,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-orders-governed",
+        "INT-no-customer-file-self-service"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.88879999994242,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-orders-governed",
+        "MIFID2-16-7-retain-communications"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.560599999749684,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-orders-governed",
+        "MIFID2-16-6-retain-orders-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.096300000455813,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-orders-governed",
+        "PSD2-97-require-sca"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.776100000555743,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-orders-governed",
+        "PSD2-97-require-sca-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.0946000002441,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-orders-governed",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.364899999345653,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-orders-governed",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.55449999998382,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-orders-governed",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.692599998554215,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-orders-governed",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.26440000049479,
+      "witness": null,
+      "pair": [
+        "GDPR-17-erase-orders-governed",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.726600001376937,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "PCI-8-3-9-rotate-password-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.96169999963604,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "PCI-10-2-log-access"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.65220000076806,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "DORA-19-report-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.23229999920295,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "DORA-19-report-incident-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.275699999634526,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "INT-hr-view-leave"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.695800000496092,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "INT-one-click-payment"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.21469999938563,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "INT-one-click-payment-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.941800001310185,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "INT-hr-update-leave"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.12690000042494,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "MIFID2-compliance-review"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.119199999593548,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "PSD2-67-ais-access"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.191499999375083,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "PSD2-67-ais-access-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.288500001086504,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "PSD2-account-holder-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.80909999999858,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "BSA-investigator-read-wires"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.829199998435797,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "CCPA-105-delete-ungoverned"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.533799998403993,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "CCPA-105-delete-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.538100000412669,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "CCPA-110-right-to-know"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.25929999924847,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "ISO-8-15-log-admin-activity"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 29.369400001087342,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "ISO-8-15-log-security-events-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.60239999910118,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.05650000096648,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.901800000094227,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-txn",
+        "NIS2-ciso-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.1226000002207,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "PCI-8-3-9-rotate-password-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.147900000054506,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "PCI-10-2-log-access"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.788800000445917,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "DORA-19-report-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.472899999731453,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "DORA-19-report-incident-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.475900000950787,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "INT-hr-view-leave"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.062199999098084,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "INT-one-click-payment"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.79289999953471,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "INT-one-click-payment-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.50270000047749,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "INT-hr-update-leave"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 28.09750000051281,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "MIFID2-compliance-review"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.720600001164712,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "PSD2-67-ais-access"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.874499999787076,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "PSD2-67-ais-access-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.612700000128825,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "PSD2-account-holder-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 26.483199999347562,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "BSA-investigator-read-wires"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.079300000157673,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "CCPA-105-delete-ungoverned"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.55919999879552,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "CCPA-105-delete-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.816799999418436,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "CCPA-110-right-to-know"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.07309999842255,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "ISO-8-15-log-admin-activity"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.048599999630824,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "ISO-8-15-log-security-events-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.683600000367733,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 25.20899999944959,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 32.340199999453034,
+      "witness": null,
+      "pair": [
+        "AMLD-40-retain-cdd-governed",
+        "NIS2-ciso-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 26.25609999995504,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "PCI-8-3-9-rotate-password-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 27.955300000030547,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "PCI-10-2-log-access"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 29.36509999926784,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "DORA-19-report-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 30.07869999964896,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "DORA-19-report-incident-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.626600000672624,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "INT-hr-view-leave"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.8355999992782,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "INT-one-click-payment"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.222500001182198,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "INT-one-click-payment-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.075099999303347,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "INT-hr-update-leave"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.575200000981567,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "MIFID2-compliance-review"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.73550000063551,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "PSD2-67-ais-access"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.257700000001932,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "PSD2-67-ais-access-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.576000001412467,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "PSD2-account-holder-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.604299999627983,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "BSA-investigator-read-wires"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.457200000440935,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "CCPA-105-delete-ungoverned"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.420100000294042,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "CCPA-105-delete-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 28.3051999995223,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "CCPA-110-right-to-know"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.859700000073644,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "ISO-8-15-log-admin-activity"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.52279999993334,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "ISO-8-15-log-security-events-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 28.381699999954435,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 27.98860000075365,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.180600000254344,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off",
+        "NIS2-ciso-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.717799999649287,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "PCI-8-3-9-rotate-password-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.010400000406662,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "PCI-10-2-log-access"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 36.22399999949266,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "DORA-19-report-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.382299999255338,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "DORA-19-report-incident-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 28.23560000069847,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "INT-hr-view-leave"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.70800000082818,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "INT-one-click-payment"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.765399999319925,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "INT-one-click-payment-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.873900000064168,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "INT-hr-update-leave"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.640399999640067,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "MIFID2-compliance-review"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.113700000365498,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "PSD2-67-ais-access"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 26.872199998251745,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "PSD2-67-ais-access-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.131799999740906,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "PSD2-account-holder-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.639600001231884,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "BSA-investigator-read-wires"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.749499999714317,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "CCPA-105-delete-ungoverned"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.573199999693315,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "CCPA-105-delete-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.99739999882877,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "CCPA-110-right-to-know"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.24340000025404,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "ISO-8-15-log-admin-activity"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.244499999127584,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "ISO-8-15-log-security-events-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.551500000190572,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.078000001172768,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.79230000122334,
+      "witness": null,
+      "pair": [
+        "AMLD-39-tipping-off-governed",
+        "NIS2-ciso-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "SAT",
+      "reason": "",
+      "elapsed_ms": 26.097699999809265,
+      "witness": {
+        "action": "display-full-pan",
+        "record_type": "cardholder-data",
+        "contains_pii": "true",
+        "legal_hold": "false",
+        "role": "investigator",
+        "str_flag": "false",
+        "documented_purpose": "false",
+        "retention_age_years": 1,
+        "legal_basis": "false",
+        "legitimate_need": "false",
+        "password_age_days": 89,
+        "sole_factor": "false",
+        "compromise_evidence": "false",
+        "sca_exemption": "false",
+        "qwac_valid": "false"
+      },
+      "pair": [
+        "AMLD-investigator-full-pan",
+        "PCI-3-3-mask-pan"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.17020000028424,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan",
+        "PCI-3-3-mask-pan-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.606299999490147,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan",
+        "NIST-63B-no-forced-rotation-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.0701999993762,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan",
+        "SOX-802-retain-audit"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 14.441500001339591,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan",
+        "INT-deny-guest-write-config"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 11.620100000072853,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan",
+        "INT-no-customer-file-self-service"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 13.32889999866893,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan",
+        "MIFID2-16-7-retain-communications"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.635699999620556,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan",
+        "MIFID2-16-6-retain-orders-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 14.57710000067891,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan",
+        "PSD2-97-require-sca"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 12.851100000261795,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan",
+        "PSD2-97-require-sca-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 13.876899998649606,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 12.112700000216137,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 13.29729999997653,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 14.193900000464055,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 12.159099998825695,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 14.916799998900387,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan-governed",
+        "PCI-3-3-mask-pan"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.772100000001956,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan-governed",
+        "PCI-3-3-mask-pan-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.030300001148134,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan-governed",
+        "NIST-63B-no-forced-rotation-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 14.338700000735116,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan-governed",
+        "SOX-802-retain-audit"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.072900000333902,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan-governed",
+        "INT-deny-guest-write-config"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 13.774700000794837,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan-governed",
+        "INT-no-customer-file-self-service"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.641899999944144,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan-governed",
+        "MIFID2-16-7-retain-communications"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.311299999666517,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan-governed",
+        "MIFID2-16-6-retain-orders-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.813099999330007,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan-governed",
+        "PSD2-97-require-sca"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.076499999850057,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan-governed",
+        "PSD2-97-require-sca-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.862799999216804,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan-governed",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.790999998600455,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan-governed",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.4780000015744,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan-governed",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 13.887200000681332,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan-governed",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.51709999977902,
+      "witness": null,
+      "pair": [
+        "AMLD-investigator-full-pan-governed",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 14.771199999813689,
+      "witness": null,
+      "pair": [
+        "PCI-8-3-9-rotate-password-governed",
+        "NIST-63B-no-forced-rotation-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.546599998444435,
+      "witness": null,
+      "pair": [
+        "PCI-8-3-9-rotate-password-governed",
+        "SOX-802-retain-audit"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.632400000162306,
+      "witness": null,
+      "pair": [
+        "PCI-8-3-9-rotate-password-governed",
+        "INT-deny-guest-write-config"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.5524999997142,
+      "witness": null,
+      "pair": [
+        "PCI-8-3-9-rotate-password-governed",
+        "INT-no-customer-file-self-service"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.515400000978843,
+      "witness": null,
+      "pair": [
+        "PCI-8-3-9-rotate-password-governed",
+        "MIFID2-16-7-retain-communications"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.71910000045318,
+      "witness": null,
+      "pair": [
+        "PCI-8-3-9-rotate-password-governed",
+        "MIFID2-16-6-retain-orders-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.74409999982163,
+      "witness": null,
+      "pair": [
+        "PCI-8-3-9-rotate-password-governed",
+        "PSD2-97-require-sca"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.748900000195135,
+      "witness": null,
+      "pair": [
+        "PCI-8-3-9-rotate-password-governed",
+        "PSD2-97-require-sca-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.696200000296813,
+      "witness": null,
+      "pair": [
+        "PCI-8-3-9-rotate-password-governed",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.35840000078315,
+      "witness": null,
+      "pair": [
+        "PCI-8-3-9-rotate-password-governed",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.177300000796095,
+      "witness": null,
+      "pair": [
+        "PCI-8-3-9-rotate-password-governed",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.23559999927238,
+      "witness": null,
+      "pair": [
+        "PCI-8-3-9-rotate-password-governed",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.891500001496752,
+      "witness": null,
+      "pair": [
+        "PCI-8-3-9-rotate-password-governed",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.221999998786487,
+      "witness": null,
+      "pair": [
+        "PCI-10-2-log-access",
+        "NIST-63B-no-forced-rotation-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.26360000106797,
+      "witness": null,
+      "pair": [
+        "PCI-10-2-log-access",
+        "SOX-802-retain-audit"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.014200000834535,
+      "witness": null,
+      "pair": [
+        "PCI-10-2-log-access",
+        "INT-deny-guest-write-config"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.89199999984703,
+      "witness": null,
+      "pair": [
+        "PCI-10-2-log-access",
+        "INT-no-customer-file-self-service"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.06680000097549,
+      "witness": null,
+      "pair": [
+        "PCI-10-2-log-access",
+        "MIFID2-16-7-retain-communications"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.15010000023176,
+      "witness": null,
+      "pair": [
+        "PCI-10-2-log-access",
+        "MIFID2-16-6-retain-orders-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.703100000086124,
+      "witness": null,
+      "pair": [
+        "PCI-10-2-log-access",
+        "PSD2-97-require-sca"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.462400001226342,
+      "witness": null,
+      "pair": [
+        "PCI-10-2-log-access",
+        "PSD2-97-require-sca-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.945399998803623,
+      "witness": null,
+      "pair": [
+        "PCI-10-2-log-access",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.51239999975951,
+      "witness": null,
+      "pair": [
+        "PCI-10-2-log-access",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 13.873900001271977,
+      "witness": null,
+      "pair": [
+        "PCI-10-2-log-access",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.713999999206862,
+      "witness": null,
+      "pair": [
+        "PCI-10-2-log-access",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.54749999984051,
+      "witness": null,
+      "pair": [
+        "PCI-10-2-log-access",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.57979999901727,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan",
+        "DORA-19-report-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.11769999990065,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan",
+        "DORA-19-report-incident-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.383100001097773,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan",
+        "INT-hr-view-leave"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.45199999884062,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan",
+        "INT-one-click-payment"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.835300001432188,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan",
+        "INT-one-click-payment-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.60300000064308,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan",
+        "INT-hr-update-leave"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.438799999581533,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan",
+        "MIFID2-compliance-review"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.438499999116175,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan",
+        "PSD2-67-ais-access"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.95540000036999,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan",
+        "PSD2-67-ais-access-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.12039999983972,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan",
+        "PSD2-account-holder-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.250299999432173,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan",
+        "BSA-investigator-read-wires"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.119099999239552,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan",
+        "CCPA-105-delete-ungoverned"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.651600001452607,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan",
+        "CCPA-105-delete-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.839400000113528,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan",
+        "CCPA-110-right-to-know"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 14.520799999445444,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan",
+        "ISO-8-15-log-admin-activity"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.48769999985234,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan",
+        "ISO-8-15-log-security-events-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 25.364799999806564,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.541299999924377,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.499199999903794,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan",
+        "NIS2-ciso-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.2695000009262,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan-governed",
+        "DORA-19-report-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.736800001031952,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan-governed",
+        "DORA-19-report-incident-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.49619999929564,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan-governed",
+        "INT-hr-view-leave"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.11139999963052,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan-governed",
+        "INT-one-click-payment"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 28.18739999929676,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan-governed",
+        "INT-one-click-payment-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.91489999939222,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan-governed",
+        "INT-hr-update-leave"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 30.745299998670816,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan-governed",
+        "MIFID2-compliance-review"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.227199999178993,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan-governed",
+        "PSD2-67-ais-access"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.795700000031502,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan-governed",
+        "PSD2-67-ais-access-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.42230000087875,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan-governed",
+        "PSD2-account-holder-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.733800000831252,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan-governed",
+        "BSA-investigator-read-wires"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.633900000277208,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan-governed",
+        "CCPA-105-delete-ungoverned"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.04070000030333,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan-governed",
+        "CCPA-105-delete-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.460699998788186,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan-governed",
+        "CCPA-110-right-to-know"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.50109999961569,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan-governed",
+        "ISO-8-15-log-admin-activity"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.58769999894139,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan-governed",
+        "ISO-8-15-log-security-events-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.846800000683288,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan-governed",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.159900001293863,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan-governed",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.089000000458327,
+      "witness": null,
+      "pair": [
+        "PCI-3-3-mask-pan-governed",
+        "NIS2-ciso-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.682699999175384,
+      "witness": null,
+      "pair": [
+        "NIST-63B-no-forced-rotation-governed",
+        "DORA-19-report-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.95929999895452,
+      "witness": null,
+      "pair": [
+        "NIST-63B-no-forced-rotation-governed",
+        "DORA-19-report-incident-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.0742999992799,
+      "witness": null,
+      "pair": [
+        "NIST-63B-no-forced-rotation-governed",
+        "INT-hr-view-leave"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.316300000355113,
+      "witness": null,
+      "pair": [
+        "NIST-63B-no-forced-rotation-governed",
+        "INT-one-click-payment"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 25.765599999431288,
+      "witness": null,
+      "pair": [
+        "NIST-63B-no-forced-rotation-governed",
+        "INT-one-click-payment-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.121000001585344,
+      "witness": null,
+      "pair": [
+        "NIST-63B-no-forced-rotation-governed",
+        "INT-hr-update-leave"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 36.96419999869249,
+      "witness": null,
+      "pair": [
+        "NIST-63B-no-forced-rotation-governed",
+        "MIFID2-compliance-review"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.892199999958393,
+      "witness": null,
+      "pair": [
+        "NIST-63B-no-forced-rotation-governed",
+        "PSD2-67-ais-access"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.885400000130176,
+      "witness": null,
+      "pair": [
+        "NIST-63B-no-forced-rotation-governed",
+        "PSD2-67-ais-access-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.38299999953597,
+      "witness": null,
+      "pair": [
+        "NIST-63B-no-forced-rotation-governed",
+        "PSD2-account-holder-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 25.39529999921797,
+      "witness": null,
+      "pair": [
+        "NIST-63B-no-forced-rotation-governed",
+        "BSA-investigator-read-wires"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.06499999879452,
+      "witness": null,
+      "pair": [
+        "NIST-63B-no-forced-rotation-governed",
+        "CCPA-105-delete-ungoverned"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.311200001335237,
+      "witness": null,
+      "pair": [
+        "NIST-63B-no-forced-rotation-governed",
+        "CCPA-105-delete-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.960099999589147,
+      "witness": null,
+      "pair": [
+        "NIST-63B-no-forced-rotation-governed",
+        "CCPA-110-right-to-know"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.16679999906046,
+      "witness": null,
+      "pair": [
+        "NIST-63B-no-forced-rotation-governed",
+        "ISO-8-15-log-admin-activity"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.044900000357302,
+      "witness": null,
+      "pair": [
+        "NIST-63B-no-forced-rotation-governed",
+        "ISO-8-15-log-security-events-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.210500000146567,
+      "witness": null,
+      "pair": [
+        "NIST-63B-no-forced-rotation-governed",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.711000000621425,
+      "witness": null,
+      "pair": [
+        "NIST-63B-no-forced-rotation-governed",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.98309999826597,
+      "witness": null,
+      "pair": [
+        "NIST-63B-no-forced-rotation-governed",
+        "NIS2-ciso-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.10319999983767,
+      "witness": null,
+      "pair": [
+        "SOX-802-retain-audit",
+        "DORA-19-report-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.90900000014517,
+      "witness": null,
+      "pair": [
+        "SOX-802-retain-audit",
+        "DORA-19-report-incident-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.558599999480066,
+      "witness": null,
+      "pair": [
+        "SOX-802-retain-audit",
+        "INT-hr-view-leave"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.15840000017488,
+      "witness": null,
+      "pair": [
+        "SOX-802-retain-audit",
+        "INT-one-click-payment"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 27.239299999564537,
+      "witness": null,
+      "pair": [
+        "SOX-802-retain-audit",
+        "INT-one-click-payment-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.65480000116804,
+      "witness": null,
+      "pair": [
+        "SOX-802-retain-audit",
+        "INT-hr-update-leave"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 25.837000001047272,
+      "witness": null,
+      "pair": [
+        "SOX-802-retain-audit",
+        "MIFID2-compliance-review"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.576200001116376,
+      "witness": null,
+      "pair": [
+        "SOX-802-retain-audit",
+        "PSD2-67-ais-access"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.978700000137906,
+      "witness": null,
+      "pair": [
+        "SOX-802-retain-audit",
+        "PSD2-67-ais-access-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 33.13249999882828,
+      "witness": null,
+      "pair": [
+        "SOX-802-retain-audit",
+        "PSD2-account-holder-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.975499999825843,
+      "witness": null,
+      "pair": [
+        "SOX-802-retain-audit",
+        "BSA-investigator-read-wires"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.658100000830018,
+      "witness": null,
+      "pair": [
+        "SOX-802-retain-audit",
+        "CCPA-105-delete-ungoverned"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.247499999735737,
+      "witness": null,
+      "pair": [
+        "SOX-802-retain-audit",
+        "CCPA-105-delete-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.17249999839987,
+      "witness": null,
+      "pair": [
+        "SOX-802-retain-audit",
+        "CCPA-110-right-to-know"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.01149999948393,
+      "witness": null,
+      "pair": [
+        "SOX-802-retain-audit",
+        "ISO-8-15-log-admin-activity"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.958200000881334,
+      "witness": null,
+      "pair": [
+        "SOX-802-retain-audit",
+        "ISO-8-15-log-security-events-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.874500000601984,
+      "witness": null,
+      "pair": [
+        "SOX-802-retain-audit",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.655700000133947,
+      "witness": null,
+      "pair": [
+        "SOX-802-retain-audit",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 27.776599999924656,
+      "witness": null,
+      "pair": [
+        "SOX-802-retain-audit",
+        "NIS2-ciso-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.1839000005275,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident",
+        "INT-deny-guest-write-config"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.719800000530086,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident",
+        "INT-no-customer-file-self-service"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.66699999968114,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident",
+        "MIFID2-16-7-retain-communications"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.49359999971057,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident",
+        "MIFID2-16-6-retain-orders-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.12189999995462,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident",
+        "PSD2-97-require-sca"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.565900000699912,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident",
+        "PSD2-97-require-sca-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.592299999203533,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.497399998930632,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.252400001481874,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.004099999321625,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.809500000425032,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.481899999140296,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident-governed",
+        "INT-deny-guest-write-config"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.142500000976725,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident-governed",
+        "INT-no-customer-file-self-service"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.9958999997325,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident-governed",
+        "MIFID2-16-7-retain-communications"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.59839999876567,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident-governed",
+        "MIFID2-16-6-retain-orders-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.464000000676606,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident-governed",
+        "PSD2-97-require-sca"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.288499999878695,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident-governed",
+        "PSD2-97-require-sca-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.09760000105598,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident-governed",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 26.964300001054653,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident-governed",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.07529999941471,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident-governed",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.612599999367376,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident-governed",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.613199999483186,
+      "witness": null,
+      "pair": [
+        "DORA-19-report-incident-governed",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.734700001208694,
+      "witness": null,
+      "pair": [
+        "INT-hr-view-leave",
+        "MIFID2-16-7-retain-communications"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.82280000083847,
+      "witness": null,
+      "pair": [
+        "INT-hr-view-leave",
+        "MIFID2-16-6-retain-orders-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.32869999977993,
+      "witness": null,
+      "pair": [
+        "INT-hr-view-leave",
+        "PSD2-97-require-sca"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.22209999995539,
+      "witness": null,
+      "pair": [
+        "INT-hr-view-leave",
+        "PSD2-97-require-sca-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.321500001547975,
+      "witness": null,
+      "pair": [
+        "INT-hr-view-leave",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 14.612099999794737,
+      "witness": null,
+      "pair": [
+        "INT-hr-view-leave",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.146899999512243,
+      "witness": null,
+      "pair": [
+        "INT-hr-view-leave",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.496500000153901,
+      "witness": null,
+      "pair": [
+        "INT-hr-view-leave",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 11.849099999380996,
+      "witness": null,
+      "pair": [
+        "INT-hr-view-leave",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 13.973699999041855,
+      "witness": null,
+      "pair": [
+        "INT-deny-guest-write-config",
+        "MIFID2-compliance-review"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.166199999133823,
+      "witness": null,
+      "pair": [
+        "INT-deny-guest-write-config",
+        "PSD2-67-ais-access"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 12.606399999640416,
+      "witness": null,
+      "pair": [
+        "INT-deny-guest-write-config",
+        "PSD2-67-ais-access-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.55980000011914,
+      "witness": null,
+      "pair": [
+        "INT-deny-guest-write-config",
+        "PSD2-account-holder-read"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.935100000409875,
+      "witness": null,
+      "pair": [
+        "INT-deny-guest-write-config",
+        "BSA-investigator-read-wires"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.74839999982214,
+      "witness": null,
+      "pair": [
+        "INT-deny-guest-write-config",
+        "CCPA-105-delete-ungoverned"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.352700000425102,
+      "witness": null,
+      "pair": [
+        "INT-deny-guest-write-config",
+        "CCPA-105-delete-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.996299999547773,
+      "witness": null,
+      "pair": [
+        "INT-deny-guest-write-config",
+        "CCPA-110-right-to-know"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.297899999495712,
+      "witness": null,
+      "pair": [
+        "INT-deny-guest-write-config",
+        "ISO-8-15-log-admin-activity"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 10.279799998897943,
+      "witness": null,
+      "pair": [
+        "INT-deny-guest-write-config",
+        "ISO-8-15-log-security-events-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 14.640600000348059,
+      "witness": null,
+      "pair": [
+        "INT-deny-guest-write-config",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 10.712200000853045,
+      "witness": null,
+      "pair": [
+        "INT-deny-guest-write-config",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.381699999939883,
+      "witness": null,
+      "pair": [
+        "INT-deny-guest-write-config",
+        "NIS2-ciso-read"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.355800000586896,
+      "witness": null,
+      "pair": [
+        "INT-one-click-payment",
+        "MIFID2-16-7-retain-communications"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.392900001141243,
+      "witness": null,
+      "pair": [
+        "INT-one-click-payment",
+        "MIFID2-16-6-retain-orders-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "SAT",
+      "reason": "",
+      "elapsed_ms": 25.198200000886573,
+      "witness": {
+        "action": "initiate-payment",
+        "record_type": "payment-order",
+        "contains_pii": "true",
+        "legal_hold": "false",
+        "role": "customer",
+        "str_flag": "false",
+        "documented_purpose": "false",
+        "retention_age_years": 1,
+        "legal_basis": "false",
+        "legitimate_need": "false",
+        "password_age_days": 89,
+        "sole_factor": "true",
+        "compromise_evidence": "false",
+        "sca_exemption": "false",
+        "qwac_valid": "false"
+      },
+      "pair": [
+        "INT-one-click-payment",
+        "PSD2-97-require-sca"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.85479999873496,
+      "witness": null,
+      "pair": [
+        "INT-one-click-payment",
+        "PSD2-97-require-sca-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.538700000339304,
+      "witness": null,
+      "pair": [
+        "INT-one-click-payment",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.026499999905354,
+      "witness": null,
+      "pair": [
+        "INT-one-click-payment",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.505000001416192,
+      "witness": null,
+      "pair": [
+        "INT-one-click-payment",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.338100000008126,
+      "witness": null,
+      "pair": [
+        "INT-one-click-payment",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.263899999510613,
+      "witness": null,
+      "pair": [
+        "INT-one-click-payment",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.10979999936535,
+      "witness": null,
+      "pair": [
+        "INT-one-click-payment-governed",
+        "MIFID2-16-7-retain-communications"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.24029999988852,
+      "witness": null,
+      "pair": [
+        "INT-one-click-payment-governed",
+        "MIFID2-16-6-retain-orders-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.99430000007851,
+      "witness": null,
+      "pair": [
+        "INT-one-click-payment-governed",
+        "PSD2-97-require-sca"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.27269999901182,
+      "witness": null,
+      "pair": [
+        "INT-one-click-payment-governed",
+        "PSD2-97-require-sca-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.545999999332707,
+      "witness": null,
+      "pair": [
+        "INT-one-click-payment-governed",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.440000001035514,
+      "witness": null,
+      "pair": [
+        "INT-one-click-payment-governed",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.284299998820643,
+      "witness": null,
+      "pair": [
+        "INT-one-click-payment-governed",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.948099999761325,
+      "witness": null,
+      "pair": [
+        "INT-one-click-payment-governed",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.710500001063338,
+      "witness": null,
+      "pair": [
+        "INT-one-click-payment-governed",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.81999999891559,
+      "witness": null,
+      "pair": [
+        "INT-no-customer-file-self-service",
+        "MIFID2-compliance-review"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.12670000072103,
+      "witness": null,
+      "pair": [
+        "INT-no-customer-file-self-service",
+        "PSD2-67-ais-access"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.144199999369448,
+      "witness": null,
+      "pair": [
+        "INT-no-customer-file-self-service",
+        "PSD2-67-ais-access-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.399100000649923,
+      "witness": null,
+      "pair": [
+        "INT-no-customer-file-self-service",
+        "PSD2-account-holder-read"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.027699999540346,
+      "witness": null,
+      "pair": [
+        "INT-no-customer-file-self-service",
+        "BSA-investigator-read-wires"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.053000001396867,
+      "witness": null,
+      "pair": [
+        "INT-no-customer-file-self-service",
+        "CCPA-105-delete-ungoverned"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.779100000145263,
+      "witness": null,
+      "pair": [
+        "INT-no-customer-file-self-service",
+        "CCPA-105-delete-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.780400000949157,
+      "witness": null,
+      "pair": [
+        "INT-no-customer-file-self-service",
+        "CCPA-110-right-to-know"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 11.219699999855948,
+      "witness": null,
+      "pair": [
+        "INT-no-customer-file-self-service",
+        "ISO-8-15-log-admin-activity"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.765899999882095,
+      "witness": null,
+      "pair": [
+        "INT-no-customer-file-self-service",
+        "ISO-8-15-log-security-events-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.825999999738997,
+      "witness": null,
+      "pair": [
+        "INT-no-customer-file-self-service",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.912100000714418,
+      "witness": null,
+      "pair": [
+        "INT-no-customer-file-self-service",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.234999999956926,
+      "witness": null,
+      "pair": [
+        "INT-no-customer-file-self-service",
+        "NIS2-ciso-read"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 38.60809999969206,
+      "witness": null,
+      "pair": [
+        "INT-hr-update-leave",
+        "MIFID2-16-7-retain-communications"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 28.420800001185853,
+      "witness": null,
+      "pair": [
+        "INT-hr-update-leave",
+        "MIFID2-16-6-retain-orders-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.9061000013171,
+      "witness": null,
+      "pair": [
+        "INT-hr-update-leave",
+        "PSD2-97-require-sca"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 14.699900000778143,
+      "witness": null,
+      "pair": [
+        "INT-hr-update-leave",
+        "PSD2-97-require-sca-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.96239999991667,
+      "witness": null,
+      "pair": [
+        "INT-hr-update-leave",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.679400001317845,
+      "witness": null,
+      "pair": [
+        "INT-hr-update-leave",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.825900001611444,
+      "witness": null,
+      "pair": [
+        "INT-hr-update-leave",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.473300000754534,
+      "witness": null,
+      "pair": [
+        "INT-hr-update-leave",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 25.816499999564257,
+      "witness": null,
+      "pair": [
+        "INT-hr-update-leave",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.47639999970852,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-7-retain-communications",
+        "PSD2-67-ais-access"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 26.977999999871827,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-7-retain-communications",
+        "PSD2-67-ais-access-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.75729999948817,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-7-retain-communications",
+        "PSD2-account-holder-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.933200000901707,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-7-retain-communications",
+        "BSA-investigator-read-wires"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.950299999545678,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-7-retain-communications",
+        "CCPA-105-delete-ungoverned"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 35.01520000099845,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-7-retain-communications",
+        "CCPA-105-delete-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 28.92969999993511,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-7-retain-communications",
+        "CCPA-110-right-to-know"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 33.91860000010638,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-7-retain-communications",
+        "ISO-8-15-log-admin-activity"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.557300000291434,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-7-retain-communications",
+        "ISO-8-15-log-security-events-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 23.50320000005013,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-7-retain-communications",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 26.821700001164572,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-7-retain-communications",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 31.58859999894048,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-7-retain-communications",
+        "NIS2-ciso-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.77959999931045,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-6-retain-orders-governed",
+        "PSD2-67-ais-access"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.56369999970775,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-6-retain-orders-governed",
+        "PSD2-67-ais-access-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.603800000069896,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-6-retain-orders-governed",
+        "PSD2-account-holder-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.403199999738717,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-6-retain-orders-governed",
+        "BSA-investigator-read-wires"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.285400000124355,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-6-retain-orders-governed",
+        "CCPA-105-delete-ungoverned"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 27.812999998786836,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-6-retain-orders-governed",
+        "CCPA-105-delete-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.011900000303285,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-6-retain-orders-governed",
+        "CCPA-110-right-to-know"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.508800000243355,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-6-retain-orders-governed",
+        "ISO-8-15-log-admin-activity"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.324699999240693,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-6-retain-orders-governed",
+        "ISO-8-15-log-security-events-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.501199998965603,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-6-retain-orders-governed",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.472500000119908,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-6-retain-orders-governed",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.131899999891175,
+      "witness": null,
+      "pair": [
+        "MIFID2-16-6-retain-orders-governed",
+        "NIS2-ciso-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.216399999393616,
+      "witness": null,
+      "pair": [
+        "MIFID2-compliance-review",
+        "PSD2-97-require-sca"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.359599998802878,
+      "witness": null,
+      "pair": [
+        "MIFID2-compliance-review",
+        "PSD2-97-require-sca-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.59410000158823,
+      "witness": null,
+      "pair": [
+        "MIFID2-compliance-review",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.924399999785237,
+      "witness": null,
+      "pair": [
+        "MIFID2-compliance-review",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.76059999874269,
+      "witness": null,
+      "pair": [
+        "MIFID2-compliance-review",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.747699998537428,
+      "witness": null,
+      "pair": [
+        "MIFID2-compliance-review",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.16379999986384,
+      "witness": null,
+      "pair": [
+        "MIFID2-compliance-review",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.933300000455347,
+      "witness": null,
+      "pair": [
+        "PSD2-97-require-sca",
+        "BSA-investigator-read-wires"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 26.383500000520144,
+      "witness": null,
+      "pair": [
+        "PSD2-97-require-sca",
+        "CCPA-105-delete-ungoverned"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.769999999378342,
+      "witness": null,
+      "pair": [
+        "PSD2-97-require-sca",
+        "CCPA-105-delete-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.006000001056236,
+      "witness": null,
+      "pair": [
+        "PSD2-97-require-sca",
+        "CCPA-110-right-to-know"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.374900000111666,
+      "witness": null,
+      "pair": [
+        "PSD2-97-require-sca",
+        "ISO-8-15-log-admin-activity"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 27.13650000077905,
+      "witness": null,
+      "pair": [
+        "PSD2-97-require-sca",
+        "ISO-8-15-log-security-events-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 24.074499999187537,
+      "witness": null,
+      "pair": [
+        "PSD2-97-require-sca",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.568599999023718,
+      "witness": null,
+      "pair": [
+        "PSD2-97-require-sca",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.93290000104753,
+      "witness": null,
+      "pair": [
+        "PSD2-97-require-sca",
+        "NIS2-ciso-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.106900001541362,
+      "witness": null,
+      "pair": [
+        "PSD2-97-require-sca-governed",
+        "BSA-investigator-read-wires"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.158799999582698,
+      "witness": null,
+      "pair": [
+        "PSD2-97-require-sca-governed",
+        "CCPA-105-delete-ungoverned"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.904500000644475,
+      "witness": null,
+      "pair": [
+        "PSD2-97-require-sca-governed",
+        "CCPA-105-delete-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.626200001264806,
+      "witness": null,
+      "pair": [
+        "PSD2-97-require-sca-governed",
+        "CCPA-110-right-to-know"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.752499999915017,
+      "witness": null,
+      "pair": [
+        "PSD2-97-require-sca-governed",
+        "ISO-8-15-log-admin-activity"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.554099999571918,
+      "witness": null,
+      "pair": [
+        "PSD2-97-require-sca-governed",
+        "ISO-8-15-log-security-events-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 14.92350000080478,
+      "witness": null,
+      "pair": [
+        "PSD2-97-require-sca-governed",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.54429999932472,
+      "witness": null,
+      "pair": [
+        "PSD2-97-require-sca-governed",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.861000000673812,
+      "witness": null,
+      "pair": [
+        "PSD2-97-require-sca-governed",
+        "NIS2-ciso-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "SAT",
+      "reason": "",
+      "elapsed_ms": 22.181199999977252,
+      "witness": {
+        "action": "read",
+        "record_type": "account-data",
+        "contains_pii": "true",
+        "legal_hold": "false",
+        "role": "tpp",
+        "str_flag": "false",
+        "documented_purpose": "false",
+        "retention_age_years": 1,
+        "legal_basis": "true",
+        "legitimate_need": "false",
+        "password_age_days": 89,
+        "sole_factor": "false",
+        "compromise_evidence": "false",
+        "sca_exemption": "false",
+        "qwac_valid": "false"
+      },
+      "pair": [
+        "PSD2-67-ais-access",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.086599999151076,
+      "witness": null,
+      "pair": [
+        "PSD2-67-ais-access",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.2113999993162,
+      "witness": null,
+      "pair": [
+        "PSD2-67-ais-access",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.54549999916344,
+      "witness": null,
+      "pair": [
+        "PSD2-67-ais-access",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.813199998883647,
+      "witness": null,
+      "pair": [
+        "PSD2-67-ais-access",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.632800001389114,
+      "witness": null,
+      "pair": [
+        "PSD2-67-ais-access-governed",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.158100000524428,
+      "witness": null,
+      "pair": [
+        "PSD2-67-ais-access-governed",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 22.616300000663614,
+      "witness": null,
+      "pair": [
+        "PSD2-67-ais-access-governed",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.272300000011455,
+      "witness": null,
+      "pair": [
+        "PSD2-67-ais-access-governed",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.217300000585965,
+      "witness": null,
+      "pair": [
+        "PSD2-67-ais-access-governed",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.351000000009662,
+      "witness": null,
+      "pair": [
+        "PSD2-account-holder-read",
+        "RTS-34-identify-tpp"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.796500001073582,
+      "witness": null,
+      "pair": [
+        "PSD2-account-holder-read",
+        "RTS-34-identify-tpp-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.25319999847852,
+      "witness": null,
+      "pair": [
+        "PSD2-account-holder-read",
+        "BSA-1010-430-retain-wire-records"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.314699998678407,
+      "witness": null,
+      "pair": [
+        "PSD2-account-holder-read",
+        "BSA-1010-430-retain-accounts-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.833199999382487,
+      "witness": null,
+      "pair": [
+        "PSD2-account-holder-read",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.498100000215345,
+      "witness": null,
+      "pair": [
+        "RTS-34-identify-tpp",
+        "BSA-investigator-read-wires"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.46589999938442,
+      "witness": null,
+      "pair": [
+        "RTS-34-identify-tpp",
+        "CCPA-105-delete-ungoverned"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.77179999994405,
+      "witness": null,
+      "pair": [
+        "RTS-34-identify-tpp",
+        "CCPA-105-delete-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.241700000246055,
+      "witness": null,
+      "pair": [
+        "RTS-34-identify-tpp",
+        "CCPA-110-right-to-know"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.188000000009197,
+      "witness": null,
+      "pair": [
+        "RTS-34-identify-tpp",
+        "ISO-8-15-log-admin-activity"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.779900001187343,
+      "witness": null,
+      "pair": [
+        "RTS-34-identify-tpp",
+        "ISO-8-15-log-security-events-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.902800000432762,
+      "witness": null,
+      "pair": [
+        "RTS-34-identify-tpp",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 13.851100000465522,
+      "witness": null,
+      "pair": [
+        "RTS-34-identify-tpp",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.246299999489565,
+      "witness": null,
+      "pair": [
+        "RTS-34-identify-tpp",
+        "NIS2-ciso-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.112999999473686,
+      "witness": null,
+      "pair": [
+        "RTS-34-identify-tpp-governed",
+        "BSA-investigator-read-wires"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.466099999684957,
+      "witness": null,
+      "pair": [
+        "RTS-34-identify-tpp-governed",
+        "CCPA-105-delete-ungoverned"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.81350000014936,
+      "witness": null,
+      "pair": [
+        "RTS-34-identify-tpp-governed",
+        "CCPA-105-delete-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.666800000166404,
+      "witness": null,
+      "pair": [
+        "RTS-34-identify-tpp-governed",
+        "CCPA-110-right-to-know"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.346700000416604,
+      "witness": null,
+      "pair": [
+        "RTS-34-identify-tpp-governed",
+        "ISO-8-15-log-admin-activity"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.132200000152807,
+      "witness": null,
+      "pair": [
+        "RTS-34-identify-tpp-governed",
+        "ISO-8-15-log-security-events-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.17500000045402,
+      "witness": null,
+      "pair": [
+        "RTS-34-identify-tpp-governed",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 14.707700000144541,
+      "witness": null,
+      "pair": [
+        "RTS-34-identify-tpp-governed",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.688299998961156,
+      "witness": null,
+      "pair": [
+        "RTS-34-identify-tpp-governed",
+        "NIS2-ciso-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "SAT",
+      "reason": "",
+      "elapsed_ms": 23.25100000052771,
+      "witness": {
+        "action": "erase",
+        "record_type": "wire-transfer-record",
+        "contains_pii": "true",
+        "legal_hold": "false",
+        "role": "account-holder",
+        "str_flag": "false",
+        "documented_purpose": "false",
+        "retention_age_years": 1,
+        "legal_basis": "false",
+        "legitimate_need": "false",
+        "password_age_days": 89,
+        "sole_factor": "false",
+        "compromise_evidence": "false",
+        "sca_exemption": "false",
+        "qwac_valid": "false"
+      },
+      "pair": [
+        "BSA-1010-430-retain-wire-records",
+        "CCPA-105-delete-ungoverned"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.7129000009445,
+      "witness": null,
+      "pair": [
+        "BSA-1010-430-retain-wire-records",
+        "CCPA-105-delete-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.05049999934272,
+      "witness": null,
+      "pair": [
+        "BSA-1010-430-retain-wire-records",
+        "CCPA-110-right-to-know"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.560000000637956,
+      "witness": null,
+      "pair": [
+        "BSA-1010-430-retain-wire-records",
+        "ISO-8-15-log-admin-activity"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.3696000007767,
+      "witness": null,
+      "pair": [
+        "BSA-1010-430-retain-wire-records",
+        "ISO-8-15-log-security-events-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.226300000198535,
+      "witness": null,
+      "pair": [
+        "BSA-1010-430-retain-wire-records",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.359800000325777,
+      "witness": null,
+      "pair": [
+        "BSA-1010-430-retain-wire-records",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.222100001570652,
+      "witness": null,
+      "pair": [
+        "BSA-1010-430-retain-wire-records",
+        "NIS2-ciso-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.967000001182896,
+      "witness": null,
+      "pair": [
+        "BSA-1010-430-retain-accounts-governed",
+        "CCPA-105-delete-ungoverned"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 16.947599999184604,
+      "witness": null,
+      "pair": [
+        "BSA-1010-430-retain-accounts-governed",
+        "CCPA-105-delete-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 15.331900000091991,
+      "witness": null,
+      "pair": [
+        "BSA-1010-430-retain-accounts-governed",
+        "CCPA-110-right-to-know"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.026999999870895,
+      "witness": null,
+      "pair": [
+        "BSA-1010-430-retain-accounts-governed",
+        "ISO-8-15-log-admin-activity"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.220599999447586,
+      "witness": null,
+      "pair": [
+        "BSA-1010-430-retain-accounts-governed",
+        "ISO-8-15-log-security-events-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 18.420600001263665,
+      "witness": null,
+      "pair": [
+        "BSA-1010-430-retain-accounts-governed",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.285599999013357,
+      "witness": null,
+      "pair": [
+        "BSA-1010-430-retain-accounts-governed",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.904800000906107,
+      "witness": null,
+      "pair": [
+        "BSA-1010-430-retain-accounts-governed",
+        "NIS2-ciso-read"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 21.249500001431443,
+      "witness": null,
+      "pair": [
+        "BSA-investigator-read-wires",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.369100000607432,
+      "witness": null,
+      "pair": [
+        "CCPA-105-delete-ungoverned",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 13.71130000006815,
+      "witness": null,
+      "pair": [
+        "CCPA-105-delete-governed",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 20.158100000116974,
+      "witness": null,
+      "pair": [
+        "CCPA-110-right-to-know",
+        "ISO-8-15-protect-logs"
+      ],
+      "governed": false
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 19.090100000539678,
+      "witness": null,
+      "pair": [
+        "ISO-8-15-protect-logs",
+        "NIS2-23-notify-incident"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 14.535700000124052,
+      "witness": null,
+      "pair": [
+        "ISO-8-15-protect-logs",
+        "NIS2-23-early-warning-governed"
+      ],
+      "governed": true
+    },
+    {
+      "status": "UNSAT",
+      "reason": "",
+      "elapsed_ms": 17.459900000176276,
+      "witness": null,
+      "pair": [
+        "ISO-8-15-protect-logs",
+        "NIS2-ciso-read"
+      ],
+      "governed": true
+    }
+  ],
+  "elapsed_ms": 14841.940199999954
+}

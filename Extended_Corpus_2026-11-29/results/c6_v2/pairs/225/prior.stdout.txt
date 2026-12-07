@@ -1,0 +1,24 @@
+**********   QUERY   ********
+P_1 \WEDGE D_2
+********  RESULTS   *********
+*********** Statistics from Z3 ************* 
+(:datatype-accessor-ax  5
+ :datatype-occurs-check 5
+ :final-checks          1
+ :max-memory            2.32
+ :memory                2.06
+ :num-allocs            134832.00
+ :rlimit-count          81)
+SATISFIABLE
+<-----  MODEL 1 with Function Interpretations .... 
+(declare-fun |urn:corp:resource:record-type| () (Array string_sort Bool)) --(Interpreted as)--> [chd-access-event -> true, system-config -> true, else -> true]
+That is : urn:corp:resource:record-type = [chd-access-event, system-config]
+(declare-fun |urn:corp:subject:role| () (Array string_sort Bool)) --(Interpreted as)--> [guest -> true, else -> true]
+That is : urn:corp:subject:role = [guest]
+(declare-fun |urn:oasis:names:tc:xacml:1.0:action:action-id|
+             ()
+             (Array string_sort Bool)) --(Interpreted as)--> [write -> true, log -> true, else -> true]
+That is : urn:oasis:names:tc:xacml:1.0:action:action-id = [write, log]
+------>
+Solving Time: 31.0 
+Memory: 2MB

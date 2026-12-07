@@ -1,0 +1,26 @@
+**********   QUERY   ********
+P_1 \WEDGE D_2
+********  RESULTS   *********
+*********** Statistics from Z3 ************* 
+(:datatype-accessor-ax  6
+ :datatype-occurs-check 6
+ :final-checks          1
+ :max-memory            2.32
+ :memory                2.06
+ :num-allocs            137247.00
+ :rlimit-count          89)
+SATISFIABLE
+<-----  MODEL 1 with Function Interpretations .... 
+(declare-fun |urn:corp:resource:contains-pii| () (Array string_sort Bool)) --(Interpreted as)--> [true -> true, else -> true]
+That is : urn:corp:resource:contains-pii = [true]
+(declare-fun |urn:corp:resource:record-type| () (Array string_sort Bool)) --(Interpreted as)--> [wire-transfer-record -> true, system-config -> true, else -> true]
+That is : urn:corp:resource:record-type = [wire-transfer-record, system-config]
+(declare-fun |urn:corp:subject:role| () (Array string_sort Bool)) --(Interpreted as)--> [guest -> true, else -> true]
+That is : urn:corp:subject:role = [guest]
+(declare-fun |urn:oasis:names:tc:xacml:1.0:action:action-id|
+             ()
+             (Array string_sort Bool)) --(Interpreted as)--> [erase -> true, write -> true, else -> true]
+That is : urn:oasis:names:tc:xacml:1.0:action:action-id = [erase, write]
+------>
+Solving Time: 16.0 
+Memory: 2MB

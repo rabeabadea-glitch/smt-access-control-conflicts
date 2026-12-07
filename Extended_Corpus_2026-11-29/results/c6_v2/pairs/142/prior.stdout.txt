@@ -1,0 +1,24 @@
+**********   QUERY   ********
+P_1 \WEDGE D_2
+********  RESULTS   *********
+*********** Statistics from Z3 ************* 
+(:datatype-accessor-ax  3
+ :datatype-occurs-check 3
+ :final-checks          1
+ :max-memory            2.31
+ :memory                2.06
+ :num-allocs            132961.00
+ :rlimit-count          65)
+SATISFIABLE
+<-----  MODEL 1 with Function Interpretations .... 
+(declare-fun |urn:corp:resource:record-type| () (Array string_sort Bool)) --(Interpreted as)--> [cardholder-data -> true, else -> true]
+That is : urn:corp:resource:record-type = [cardholder-data]
+(declare-fun |urn:corp:subject:role| () (Array string_sort Bool)) --(Interpreted as)--> [investigator -> true, else -> true]
+That is : urn:corp:subject:role = [investigator]
+(declare-fun |urn:oasis:names:tc:xacml:1.0:action:action-id|
+             ()
+             (Array string_sort Bool)) --(Interpreted as)--> [display-full-pan -> true, else -> true]
+That is : urn:oasis:names:tc:xacml:1.0:action:action-id = [display-full-pan]
+------>
+Solving Time: 28.0 
+Memory: 2MB

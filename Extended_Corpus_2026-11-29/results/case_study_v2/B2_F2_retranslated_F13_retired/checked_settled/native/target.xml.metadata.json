@@ -1,0 +1,2769 @@
+{
+  "profile": "cpm-xacml-paired-1",
+  "xml_sha256": "3d8152088bbab023098fb4440e97ba777b1ecb1d9296860ceb7b0a7d09f01f00",
+  "model_sha256": "efd469321a2a1ab63698afefc005147bfa32b357a459354c67fb963a8eb7b3ee",
+  "model": {
+    "schema_version": "cpm-1",
+    "attributes": {
+      "action": {
+        "type": "enum",
+        "values": [
+          "display-full-pan",
+          "erase",
+          "force-password-change",
+          "initiate-payment",
+          "log",
+          "purge",
+          "read",
+          "transmit",
+          "write",
+          "__OTHER__"
+        ]
+      },
+      "record_type": {
+        "type": "enum",
+        "values": [
+          "account-data",
+          "admin-activity",
+          "audit-workpaper",
+          "cardholder-data",
+          "cdd-record",
+          "chd-access-event",
+          "consumer-account-record",
+          "credential",
+          "customer-file",
+          "early-warning",
+          "incident-report",
+          "kyc-file",
+          "leave-request",
+          "low-value-payment",
+          "major-incident-report",
+          "order-record",
+          "payment-account",
+          "payment-card-record",
+          "payment-order",
+          "security-event",
+          "significant-incident-notification",
+          "svc-credential",
+          "system-config",
+          "trade-communication",
+          "transaction-record",
+          "wire-transfer-record",
+          "__OTHER__"
+        ]
+      },
+      "contains_pii": {
+        "type": "enum",
+        "values": [
+          "true",
+          "__OTHER__"
+        ]
+      },
+      "legal_hold": {
+        "type": "enum",
+        "values": [
+          "false",
+          "true",
+          "__OTHER__"
+        ]
+      },
+      "role": {
+        "type": "enum",
+        "values": [
+          "account-holder",
+          "ciso",
+          "compliance-officer",
+          "customer",
+          "data-subject",
+          "guest",
+          "hr-manager",
+          "investigator",
+          "support-agent",
+          "tpp",
+          "__OTHER__"
+        ]
+      },
+      "str_flag": {
+        "type": "enum",
+        "values": [
+          "false",
+          "true",
+          "__OTHER__"
+        ]
+      },
+      "documented_purpose": {
+        "type": "enum",
+        "values": [
+          "false",
+          "true",
+          "__OTHER__"
+        ]
+      },
+      "retention_age_years": {
+        "type": "int",
+        "min": 1,
+        "max": 8
+      },
+      "legal_basis": {
+        "type": "enum",
+        "values": [
+          "false",
+          "true",
+          "__OTHER__"
+        ]
+      },
+      "legitimate_need": {
+        "type": "enum",
+        "values": [
+          "false",
+          "true",
+          "__OTHER__"
+        ]
+      },
+      "password_age_days": {
+        "type": "int",
+        "min": 89,
+        "max": 91
+      },
+      "sole_factor": {
+        "type": "enum",
+        "values": [
+          "false",
+          "true",
+          "__OTHER__"
+        ]
+      },
+      "compromise_evidence": {
+        "type": "enum",
+        "values": [
+          "false",
+          "__OTHER__"
+        ]
+      },
+      "sca_exemption": {
+        "type": "enum",
+        "values": [
+          "false",
+          "true",
+          "__OTHER__"
+        ]
+      },
+      "qwac_valid": {
+        "type": "enum",
+        "values": [
+          "false",
+          "true",
+          "__OTHER__"
+        ]
+      }
+    },
+    "sources": {
+      "GDPR": {
+        "kind": "internal",
+        "citation": "cross_source_corpus_v2.xml Policy GDPR",
+        "mapping_status": "researcher-written clause translation; see README"
+      },
+      "AMLD": {
+        "kind": "internal",
+        "citation": "cross_source_corpus_v2.xml Policy AMLD",
+        "mapping_status": "researcher-written clause translation; see README"
+      },
+      "PCI_DSS": {
+        "kind": "internal",
+        "citation": "cross_source_corpus_v2.xml Policy PCI_DSS",
+        "mapping_status": "researcher-written clause translation; see README"
+      },
+      "NIST_63B": {
+        "kind": "internal",
+        "citation": "cross_source_corpus_v2.xml Policy NIST_63B",
+        "mapping_status": "researcher-written clause translation; see README"
+      },
+      "SOX": {
+        "kind": "internal",
+        "citation": "cross_source_corpus_v2.xml Policy SOX",
+        "mapping_status": "researcher-written clause translation; see README"
+      },
+      "DORA": {
+        "kind": "internal",
+        "citation": "cross_source_corpus_v2.xml Policy DORA",
+        "mapping_status": "researcher-written clause translation; see README"
+      },
+      "INTERNAL": {
+        "kind": "internal",
+        "citation": "cross_source_corpus_v2.xml Policy INTERNAL",
+        "mapping_status": "researcher-written clause translation; see README"
+      },
+      "MIFID2": {
+        "kind": "internal",
+        "citation": "cross_source_corpus_v2.xml Policy MIFID2",
+        "mapping_status": "researcher-written clause translation; see README"
+      },
+      "PSD2": {
+        "kind": "internal",
+        "citation": "cross_source_corpus_v2.xml Policy PSD2",
+        "mapping_status": "researcher-written clause translation; see README"
+      },
+      "RTS_SCA": {
+        "kind": "internal",
+        "citation": "cross_source_corpus_v2.xml Policy RTS_SCA",
+        "mapping_status": "researcher-written clause translation; see README"
+      },
+      "BSA": {
+        "kind": "internal",
+        "citation": "cross_source_corpus_v2.xml Policy BSA",
+        "mapping_status": "researcher-written clause translation; see README"
+      },
+      "CCPA": {
+        "kind": "internal",
+        "citation": "cross_source_corpus_v2.xml Policy CCPA",
+        "mapping_status": "researcher-written clause translation; see README"
+      },
+      "ISO27001": {
+        "kind": "internal",
+        "citation": "cross_source_corpus_v2.xml Policy ISO27001",
+        "mapping_status": "researcher-written clause translation; see README"
+      },
+      "NIS2": {
+        "kind": "internal",
+        "citation": "cross_source_corpus_v2.xml Policy NIS2",
+        "mapping_status": "researcher-written clause translation; see README"
+      }
+    },
+    "rules": [
+      {
+        "id": "GDPR-17-erase-ungoverned",
+        "source": "GDPR",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "and",
+              "args": [
+                {
+                  "op": "eq",
+                  "attr": "action",
+                  "value": "erase"
+                },
+                {
+                  "op": "eq",
+                  "attr": "record_type",
+                  "value": "transaction-record"
+                },
+                {
+                  "op": "eq",
+                  "attr": "contains_pii",
+                  "value": "true"
+                }
+              ]
+            },
+            {
+              "op": "not",
+              "arg": {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "eq",
+                    "attr": "action",
+                    "value": "erase"
+                  },
+                  {
+                    "op": "eq",
+                    "attr": "record_type",
+                    "value": "transaction-record"
+                  },
+                  {
+                    "op": "lt",
+                    "attr": "retention_age_years",
+                    "value": 5
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "GDPR-17-erase-governed",
+        "source": "GDPR",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "erase"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "cdd-record"
+            },
+            {
+              "op": "eq",
+              "attr": "contains_pii",
+              "value": "true"
+            },
+            {
+              "op": "eq",
+              "attr": "legal_hold",
+              "value": "false"
+            }
+          ]
+        }
+      },
+      {
+        "id": "GDPR-15-subject-access-ungoverned",
+        "source": "GDPR",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "and",
+              "args": [
+                {
+                  "op": "eq",
+                  "attr": "role",
+                  "value": "data-subject"
+                },
+                {
+                  "op": "eq",
+                  "attr": "action",
+                  "value": "read"
+                },
+                {
+                  "op": "eq",
+                  "attr": "record_type",
+                  "value": "customer-file"
+                },
+                {
+                  "op": "eq",
+                  "attr": "contains_pii",
+                  "value": "true"
+                }
+              ]
+            },
+            {
+              "op": "not",
+              "arg": {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "eq",
+                    "attr": "role",
+                    "value": "data-subject"
+                  },
+                  {
+                    "op": "eq",
+                    "attr": "action",
+                    "value": "read"
+                  },
+                  {
+                    "op": "eq",
+                    "attr": "record_type",
+                    "value": "customer-file"
+                  },
+                  {
+                    "op": "eq",
+                    "attr": "str_flag",
+                    "value": "true"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "GDPR-15-subject-access-governed",
+        "source": "GDPR",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "data-subject"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "read"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "kyc-file"
+            },
+            {
+              "op": "eq",
+              "attr": "str_flag",
+              "value": "false"
+            }
+          ]
+        }
+      },
+      {
+        "id": "GDPR-5c-minimisation",
+        "source": "GDPR",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "and",
+              "args": [
+                {
+                  "op": "eq",
+                  "attr": "action",
+                  "value": "log"
+                },
+                {
+                  "op": "eq",
+                  "attr": "contains_pii",
+                  "value": "true"
+                },
+                {
+                  "op": "eq",
+                  "attr": "documented_purpose",
+                  "value": "false"
+                }
+              ]
+            },
+            {
+              "op": "not",
+              "arg": {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "eq",
+                    "attr": "action",
+                    "value": "log"
+                  },
+                  {
+                    "op": "eq",
+                    "attr": "record_type",
+                    "value": "chd-access-event"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "GDPR-5e-storage-purge",
+        "source": "GDPR",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "and",
+              "args": [
+                {
+                  "op": "eq",
+                  "attr": "action",
+                  "value": "purge"
+                },
+                {
+                  "op": "eq",
+                  "attr": "contains_pii",
+                  "value": "true"
+                },
+                {
+                  "op": "gt",
+                  "attr": "retention_age_years",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "op": "not",
+              "arg": {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "eq",
+                    "attr": "action",
+                    "value": "purge"
+                  },
+                  {
+                    "op": "eq",
+                    "attr": "record_type",
+                    "value": "audit-workpaper"
+                  },
+                  {
+                    "op": "lt",
+                    "attr": "retention_age_years",
+                    "value": 7
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "GDPR-6-restrict-transfer-ungoverned",
+        "source": "GDPR",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "and",
+              "args": [
+                {
+                  "op": "and",
+                  "args": [
+                    {
+                      "op": "eq",
+                      "attr": "action",
+                      "value": "transmit"
+                    },
+                    {
+                      "op": "eq",
+                      "attr": "contains_pii",
+                      "value": "true"
+                    },
+                    {
+                      "op": "eq",
+                      "attr": "legal_basis",
+                      "value": "false"
+                    }
+                  ]
+                },
+                {
+                  "op": "not",
+                  "arg": {
+                    "op": "and",
+                    "args": [
+                      {
+                        "op": "eq",
+                        "attr": "action",
+                        "value": "transmit"
+                      },
+                      {
+                        "op": "eq",
+                        "attr": "record_type",
+                        "value": "incident-report"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "op": "not",
+              "arg": {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "eq",
+                    "attr": "action",
+                    "value": "transmit"
+                  },
+                  {
+                    "op": "eq",
+                    "attr": "record_type",
+                    "value": "significant-incident-notification"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "GDPR-17-erase-communications-ungoverned",
+        "source": "GDPR",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "and",
+              "args": [
+                {
+                  "op": "eq",
+                  "attr": "action",
+                  "value": "erase"
+                },
+                {
+                  "op": "eq",
+                  "attr": "record_type",
+                  "value": "trade-communication"
+                },
+                {
+                  "op": "eq",
+                  "attr": "contains_pii",
+                  "value": "true"
+                }
+              ]
+            },
+            {
+              "op": "not",
+              "arg": {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "eq",
+                    "attr": "action",
+                    "value": "erase"
+                  },
+                  {
+                    "op": "eq",
+                    "attr": "record_type",
+                    "value": "trade-communication"
+                  },
+                  {
+                    "op": "lt",
+                    "attr": "retention_age_years",
+                    "value": 5
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "GDPR-17-erase-orders-governed",
+        "source": "GDPR",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "erase"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "order-record"
+            },
+            {
+              "op": "eq",
+              "attr": "contains_pii",
+              "value": "true"
+            },
+            {
+              "op": "eq",
+              "attr": "legal_hold",
+              "value": "false"
+            }
+          ]
+        }
+      },
+      {
+        "id": "AMLD-40-retain-txn",
+        "source": "AMLD",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "erase"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "transaction-record"
+            },
+            {
+              "op": "lt",
+              "attr": "retention_age_years",
+              "value": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "AMLD-40-retain-cdd-governed",
+        "source": "AMLD",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "erase"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "cdd-record"
+            },
+            {
+              "op": "eq",
+              "attr": "legal_hold",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      {
+        "id": "AMLD-39-tipping-off",
+        "source": "AMLD",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "data-subject"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "read"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "customer-file"
+            },
+            {
+              "op": "eq",
+              "attr": "str_flag",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      {
+        "id": "AMLD-39-tipping-off-governed",
+        "source": "AMLD",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "data-subject"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "read"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "kyc-file"
+            },
+            {
+              "op": "eq",
+              "attr": "str_flag",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      {
+        "id": "AMLD-investigator-full-pan",
+        "source": "AMLD",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "investigator"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "display-full-pan"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "cardholder-data"
+            }
+          ]
+        }
+      },
+      {
+        "id": "AMLD-investigator-full-pan-governed",
+        "source": "AMLD",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "investigator"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "display-full-pan"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "payment-card-record"
+            },
+            {
+              "op": "eq",
+              "attr": "legitimate_need",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      {
+        "id": "PCI-8-3-9-rotate-password-governed",
+        "source": "PCI_DSS",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "force-password-change"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "svc-credential"
+            },
+            {
+              "op": "eq",
+              "attr": "sole_factor",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      {
+        "id": "PCI-10-2-log-access",
+        "source": "PCI_DSS",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "log"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "chd-access-event"
+            }
+          ]
+        }
+      },
+      {
+        "id": "PCI-3-3-mask-pan",
+        "source": "PCI_DSS",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "and",
+              "args": [
+                {
+                  "op": "eq",
+                  "attr": "action",
+                  "value": "display-full-pan"
+                },
+                {
+                  "op": "eq",
+                  "attr": "record_type",
+                  "value": "cardholder-data"
+                }
+              ]
+            },
+            {
+              "op": "not",
+              "arg": {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "eq",
+                    "attr": "role",
+                    "value": "investigator"
+                  },
+                  {
+                    "op": "eq",
+                    "attr": "action",
+                    "value": "display-full-pan"
+                  },
+                  {
+                    "op": "eq",
+                    "attr": "record_type",
+                    "value": "cardholder-data"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "PCI-3-3-mask-pan-governed",
+        "source": "PCI_DSS",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "display-full-pan"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "payment-card-record"
+            },
+            {
+              "op": "eq",
+              "attr": "legitimate_need",
+              "value": "false"
+            }
+          ]
+        }
+      },
+      {
+        "id": "NIST-63B-no-forced-rotation-governed",
+        "source": "NIST_63B",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "force-password-change"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "svc-credential"
+            },
+            {
+              "op": "eq",
+              "attr": "sole_factor",
+              "value": "false"
+            }
+          ]
+        }
+      },
+      {
+        "id": "SOX-802-retain-audit",
+        "source": "SOX",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "purge"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "audit-workpaper"
+            },
+            {
+              "op": "lt",
+              "attr": "retention_age_years",
+              "value": 7
+            }
+          ]
+        }
+      },
+      {
+        "id": "DORA-19-report-incident",
+        "source": "DORA",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "transmit"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "incident-report"
+            }
+          ]
+        }
+      },
+      {
+        "id": "DORA-19-report-incident-governed",
+        "source": "DORA",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "transmit"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "major-incident-report"
+            },
+            {
+              "op": "eq",
+              "attr": "legal_basis",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      {
+        "id": "INT-hr-view-leave",
+        "source": "INTERNAL",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "hr-manager"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "read"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "leave-request"
+            }
+          ]
+        }
+      },
+      {
+        "id": "INT-deny-guest-write-config",
+        "source": "INTERNAL",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "guest"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "write"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "system-config"
+            }
+          ]
+        }
+      },
+      {
+        "id": "INT-one-click-payment",
+        "source": "INTERNAL",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "and",
+              "args": [
+                {
+                  "op": "eq",
+                  "attr": "role",
+                  "value": "customer"
+                },
+                {
+                  "op": "eq",
+                  "attr": "action",
+                  "value": "initiate-payment"
+                },
+                {
+                  "op": "eq",
+                  "attr": "record_type",
+                  "value": "payment-order"
+                }
+              ]
+            },
+            {
+              "op": "not",
+              "arg": {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "eq",
+                    "attr": "action",
+                    "value": "initiate-payment"
+                  },
+                  {
+                    "op": "eq",
+                    "attr": "record_type",
+                    "value": "payment-order"
+                  },
+                  {
+                    "op": "eq",
+                    "attr": "sole_factor",
+                    "value": "true"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "INT-one-click-payment-governed",
+        "source": "INTERNAL",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "customer"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "initiate-payment"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "low-value-payment"
+            },
+            {
+              "op": "eq",
+              "attr": "sca_exemption",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      {
+        "id": "INT-no-customer-file-self-service",
+        "source": "INTERNAL",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "and",
+              "args": [
+                {
+                  "op": "eq",
+                  "attr": "role",
+                  "value": "data-subject"
+                },
+                {
+                  "op": "eq",
+                  "attr": "action",
+                  "value": "read"
+                },
+                {
+                  "op": "eq",
+                  "attr": "record_type",
+                  "value": "customer-file"
+                },
+                {
+                  "op": "eq",
+                  "attr": "contains_pii",
+                  "value": "true"
+                }
+              ]
+            },
+            {
+              "op": "not",
+              "arg": {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "and",
+                    "args": [
+                      {
+                        "op": "eq",
+                        "attr": "role",
+                        "value": "data-subject"
+                      },
+                      {
+                        "op": "eq",
+                        "attr": "action",
+                        "value": "read"
+                      },
+                      {
+                        "op": "eq",
+                        "attr": "record_type",
+                        "value": "customer-file"
+                      },
+                      {
+                        "op": "eq",
+                        "attr": "contains_pii",
+                        "value": "true"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "not",
+                    "arg": {
+                      "op": "and",
+                      "args": [
+                        {
+                          "op": "eq",
+                          "attr": "role",
+                          "value": "data-subject"
+                        },
+                        {
+                          "op": "eq",
+                          "attr": "action",
+                          "value": "read"
+                        },
+                        {
+                          "op": "eq",
+                          "attr": "record_type",
+                          "value": "customer-file"
+                        },
+                        {
+                          "op": "eq",
+                          "attr": "str_flag",
+                          "value": "true"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "INT-hr-update-leave",
+        "source": "INTERNAL",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "hr-manager"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "write"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "leave-request"
+            }
+          ]
+        }
+      },
+      {
+        "id": "MIFID2-16-7-retain-communications",
+        "source": "MIFID2",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "erase"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "trade-communication"
+            },
+            {
+              "op": "lt",
+              "attr": "retention_age_years",
+              "value": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "MIFID2-16-6-retain-orders-governed",
+        "source": "MIFID2",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "erase"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "order-record"
+            },
+            {
+              "op": "eq",
+              "attr": "legal_hold",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      {
+        "id": "MIFID2-compliance-review",
+        "source": "MIFID2",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "compliance-officer"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "read"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "trade-communication"
+            }
+          ]
+        }
+      },
+      {
+        "id": "PSD2-97-require-sca",
+        "source": "PSD2",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "initiate-payment"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "payment-order"
+            },
+            {
+              "op": "eq",
+              "attr": "sole_factor",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      {
+        "id": "PSD2-97-require-sca-governed",
+        "source": "PSD2",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "initiate-payment"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "low-value-payment"
+            },
+            {
+              "op": "eq",
+              "attr": "sole_factor",
+              "value": "true"
+            },
+            {
+              "op": "eq",
+              "attr": "sca_exemption",
+              "value": "false"
+            }
+          ]
+        }
+      },
+      {
+        "id": "PSD2-67-ais-access",
+        "source": "PSD2",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "and",
+              "args": [
+                {
+                  "op": "eq",
+                  "attr": "role",
+                  "value": "tpp"
+                },
+                {
+                  "op": "eq",
+                  "attr": "action",
+                  "value": "read"
+                },
+                {
+                  "op": "eq",
+                  "attr": "record_type",
+                  "value": "account-data"
+                },
+                {
+                  "op": "eq",
+                  "attr": "legal_basis",
+                  "value": "true"
+                }
+              ]
+            },
+            {
+              "op": "not",
+              "arg": {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "eq",
+                    "attr": "role",
+                    "value": "tpp"
+                  },
+                  {
+                    "op": "eq",
+                    "attr": "action",
+                    "value": "read"
+                  },
+                  {
+                    "op": "eq",
+                    "attr": "record_type",
+                    "value": "account-data"
+                  },
+                  {
+                    "op": "eq",
+                    "attr": "qwac_valid",
+                    "value": "false"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "PSD2-67-ais-access-governed",
+        "source": "PSD2",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "tpp"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "read"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "payment-account"
+            },
+            {
+              "op": "eq",
+              "attr": "legal_basis",
+              "value": "true"
+            },
+            {
+              "op": "eq",
+              "attr": "qwac_valid",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      {
+        "id": "PSD2-account-holder-read",
+        "source": "PSD2",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "account-holder"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "read"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "payment-account"
+            }
+          ]
+        }
+      },
+      {
+        "id": "RTS-34-identify-tpp",
+        "source": "RTS_SCA",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "tpp"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "read"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "account-data"
+            },
+            {
+              "op": "eq",
+              "attr": "qwac_valid",
+              "value": "false"
+            }
+          ]
+        }
+      },
+      {
+        "id": "RTS-34-identify-tpp-governed",
+        "source": "RTS_SCA",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "tpp"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "read"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "payment-account"
+            },
+            {
+              "op": "eq",
+              "attr": "qwac_valid",
+              "value": "false"
+            }
+          ]
+        }
+      },
+      {
+        "id": "BSA-1010-430-retain-wire-records",
+        "source": "BSA",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "erase"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "wire-transfer-record"
+            },
+            {
+              "op": "lt",
+              "attr": "retention_age_years",
+              "value": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "BSA-1010-430-retain-accounts-governed",
+        "source": "BSA",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "erase"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "consumer-account-record"
+            },
+            {
+              "op": "eq",
+              "attr": "legal_hold",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      {
+        "id": "BSA-investigator-read-wires",
+        "source": "BSA",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "investigator"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "read"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "wire-transfer-record"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CCPA-105-delete-ungoverned",
+        "source": "CCPA",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "and",
+              "args": [
+                {
+                  "op": "eq",
+                  "attr": "action",
+                  "value": "erase"
+                },
+                {
+                  "op": "eq",
+                  "attr": "record_type",
+                  "value": "wire-transfer-record"
+                },
+                {
+                  "op": "eq",
+                  "attr": "contains_pii",
+                  "value": "true"
+                }
+              ]
+            },
+            {
+              "op": "not",
+              "arg": {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "eq",
+                    "attr": "action",
+                    "value": "erase"
+                  },
+                  {
+                    "op": "eq",
+                    "attr": "record_type",
+                    "value": "wire-transfer-record"
+                  },
+                  {
+                    "op": "lt",
+                    "attr": "retention_age_years",
+                    "value": 5
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "CCPA-105-delete-governed",
+        "source": "CCPA",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "erase"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "consumer-account-record"
+            },
+            {
+              "op": "eq",
+              "attr": "contains_pii",
+              "value": "true"
+            },
+            {
+              "op": "eq",
+              "attr": "legal_hold",
+              "value": "false"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CCPA-110-right-to-know",
+        "source": "CCPA",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "data-subject"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "read"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "consumer-account-record"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ISO-8-15-log-admin-activity",
+        "source": "ISO27001",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "and",
+              "args": [
+                {
+                  "op": "eq",
+                  "attr": "action",
+                  "value": "log"
+                },
+                {
+                  "op": "eq",
+                  "attr": "record_type",
+                  "value": "admin-activity"
+                }
+              ]
+            },
+            {
+              "op": "not",
+              "arg": {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "and",
+                    "args": [
+                      {
+                        "op": "eq",
+                        "attr": "action",
+                        "value": "log"
+                      },
+                      {
+                        "op": "eq",
+                        "attr": "contains_pii",
+                        "value": "true"
+                      },
+                      {
+                        "op": "eq",
+                        "attr": "documented_purpose",
+                        "value": "false"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "not",
+                    "arg": {
+                      "op": "and",
+                      "args": [
+                        {
+                          "op": "eq",
+                          "attr": "action",
+                          "value": "log"
+                        },
+                        {
+                          "op": "eq",
+                          "attr": "record_type",
+                          "value": "chd-access-event"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "ISO-8-15-log-security-events-governed",
+        "source": "ISO27001",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "log"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "security-event"
+            },
+            {
+              "op": "eq",
+              "attr": "documented_purpose",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ISO-8-15-protect-logs",
+        "source": "ISO27001",
+        "effect": "Deny",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "guest"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "read"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "admin-activity"
+            }
+          ]
+        }
+      },
+      {
+        "id": "NIS2-23-notify-incident",
+        "source": "NIS2",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "transmit"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "significant-incident-notification"
+            }
+          ]
+        }
+      },
+      {
+        "id": "NIS2-23-early-warning-governed",
+        "source": "NIS2",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "transmit"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "early-warning"
+            },
+            {
+              "op": "eq",
+              "attr": "legal_basis",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      {
+        "id": "NIS2-ciso-read",
+        "source": "NIS2",
+        "effect": "Permit",
+        "condition": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "ciso"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "read"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "significant-incident-notification"
+            }
+          ]
+        }
+      }
+    ],
+    "precedence": [
+      {
+        "higher": "AMLD",
+        "lower": "GDPR",
+        "approval_id": "CASE_STUDY_CONFIGURATION_NOT_AN_APPROVAL"
+      },
+      {
+        "higher": "AMLD",
+        "lower": "PCI_DSS",
+        "approval_id": "CASE_STUDY_CONFIGURATION_NOT_AN_APPROVAL"
+      },
+      {
+        "higher": "PCI_DSS",
+        "lower": "GDPR",
+        "approval_id": "CASE_STUDY_CONFIGURATION_NOT_AN_APPROVAL"
+      },
+      {
+        "higher": "SOX",
+        "lower": "GDPR",
+        "approval_id": "CASE_STUDY_CONFIGURATION_NOT_AN_APPROVAL"
+      },
+      {
+        "higher": "DORA",
+        "lower": "GDPR",
+        "approval_id": "CASE_STUDY_CONFIGURATION_NOT_AN_APPROVAL"
+      },
+      {
+        "higher": "MIFID2",
+        "lower": "GDPR",
+        "approval_id": "CASE_STUDY_CONFIGURATION_NOT_AN_APPROVAL"
+      },
+      {
+        "higher": "PSD2",
+        "lower": "INTERNAL",
+        "approval_id": "CASE_STUDY_CONFIGURATION_NOT_AN_APPROVAL"
+      },
+      {
+        "higher": "BSA",
+        "lower": "CCPA",
+        "approval_id": "CASE_STUDY_CONFIGURATION_NOT_AN_APPROVAL"
+      },
+      {
+        "higher": "GDPR",
+        "lower": "ISO27001",
+        "approval_id": "CASE_STUDY_CONFIGURATION_NOT_AN_APPROVAL"
+      },
+      {
+        "higher": "GDPR",
+        "lower": "INTERNAL",
+        "approval_id": "CASE_STUDY_CONFIGURATION_NOT_AN_APPROVAL"
+      },
+      {
+        "higher": "PCI_DSS",
+        "lower": "INTERNAL",
+        "approval_id": "CASE_STUDY_CONFIGURATION_NOT_AN_APPROVAL"
+      },
+      {
+        "higher": "NIS2",
+        "lower": "GDPR",
+        "approval_id": "CASE_STUDY_CONFIGURATION_NOT_AN_APPROVAL"
+      },
+      {
+        "higher": "RTS_SCA",
+        "lower": "PSD2",
+        "approval_id": "CASE_STUDY_CONFIGURATION_NOT_AN_APPROVAL"
+      }
+    ],
+    "invariants": [
+      {
+        "id": "F1-retain-transaction-records",
+        "required": "Deny",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "erase"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "transaction-record"
+            },
+            {
+              "op": "lt",
+              "attr": "retention_age_years",
+              "value": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "F1-erase-after-retention",
+        "required": "Permit",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "erase"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "transaction-record"
+            },
+            {
+              "op": "eq",
+              "attr": "contains_pii",
+              "value": "true"
+            },
+            {
+              "op": "ge",
+              "attr": "retention_age_years",
+              "value": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "F4-no-tipping-off",
+        "required": "Deny",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "data-subject"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "read"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "customer-file"
+            },
+            {
+              "op": "eq",
+              "attr": "str_flag",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      {
+        "id": "F4-subject-access",
+        "required": "Permit",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "data-subject"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "read"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "customer-file"
+            },
+            {
+              "op": "eq",
+              "attr": "contains_pii",
+              "value": "true"
+            },
+            {
+              "op": "eq",
+              "attr": "str_flag",
+              "value": "false"
+            }
+          ]
+        }
+      },
+      {
+        "id": "F5-investigator-full-pan",
+        "required": "Permit",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "investigator"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "display-full-pan"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "cardholder-data"
+            }
+          ]
+        }
+      },
+      {
+        "id": "F3-log-chd-access",
+        "required": "Permit",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "log"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "chd-access-event"
+            }
+          ]
+        }
+      },
+      {
+        "id": "F6-retain-audit-workpapers",
+        "required": "Deny",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "purge"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "audit-workpaper"
+            },
+            {
+              "op": "lt",
+              "attr": "retention_age_years",
+              "value": 7
+            }
+          ]
+        }
+      },
+      {
+        "id": "F7-report-incident",
+        "required": "Permit",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "transmit"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "incident-report"
+            }
+          ]
+        }
+      },
+      {
+        "id": "INT-guest-no-config-write",
+        "required": "Deny",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "guest"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "write"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "system-config"
+            }
+          ]
+        }
+      },
+      {
+        "id": "F8-retain-communications",
+        "required": "Deny",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "erase"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "trade-communication"
+            },
+            {
+              "op": "lt",
+              "attr": "retention_age_years",
+              "value": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "F8-erase-communications-after-retention",
+        "required": "Permit",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "erase"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "trade-communication"
+            },
+            {
+              "op": "eq",
+              "attr": "contains_pii",
+              "value": "true"
+            },
+            {
+              "op": "ge",
+              "attr": "retention_age_years",
+              "value": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "F9-sca-required",
+        "required": "Deny",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "initiate-payment"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "payment-order"
+            },
+            {
+              "op": "eq",
+              "attr": "sole_factor",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      {
+        "id": "F9-authenticated-payment",
+        "required": "Permit",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "customer"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "initiate-payment"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "payment-order"
+            },
+            {
+              "op": "eq",
+              "attr": "sole_factor",
+              "value": "false"
+            }
+          ]
+        }
+      },
+      {
+        "id": "F10-retain-wire-records",
+        "required": "Deny",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "erase"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "wire-transfer-record"
+            },
+            {
+              "op": "lt",
+              "attr": "retention_age_years",
+              "value": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "F10-delete-after-retention",
+        "required": "Permit",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "erase"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "wire-transfer-record"
+            },
+            {
+              "op": "eq",
+              "attr": "contains_pii",
+              "value": "true"
+            },
+            {
+              "op": "ge",
+              "attr": "retention_age_years",
+              "value": 5
+            }
+          ]
+        }
+      },
+      {
+        "id": "F11-minimise-admin-logs",
+        "required": "Deny",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "log"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "admin-activity"
+            },
+            {
+              "op": "eq",
+              "attr": "contains_pii",
+              "value": "true"
+            },
+            {
+              "op": "eq",
+              "attr": "documented_purpose",
+              "value": "false"
+            }
+          ]
+        }
+      },
+      {
+        "id": "F11-log-admin-activity",
+        "required": "Permit",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "log"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "admin-activity"
+            },
+            {
+              "op": "ne",
+              "attr": "documented_purpose",
+              "value": "false"
+            }
+          ]
+        }
+      },
+      {
+        "id": "F13-mask-pan-for-support",
+        "required": "Deny",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "support-agent"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "display-full-pan"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "cardholder-data"
+            }
+          ]
+        }
+      },
+      {
+        "id": "F14-notify-significant-incident",
+        "required": "Permit",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "transmit"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "significant-incident-notification"
+            }
+          ]
+        }
+      },
+      {
+        "id": "F15-identify-tpp",
+        "required": "Deny",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "tpp"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "read"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "account-data"
+            },
+            {
+              "op": "eq",
+              "attr": "qwac_valid",
+              "value": "false"
+            }
+          ]
+        }
+      },
+      {
+        "id": "F15-ais-access",
+        "required": "Permit",
+        "when": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "attr": "role",
+              "value": "tpp"
+            },
+            {
+              "op": "eq",
+              "attr": "action",
+              "value": "read"
+            },
+            {
+              "op": "eq",
+              "attr": "record_type",
+              "value": "account-data"
+            },
+            {
+              "op": "eq",
+              "attr": "legal_basis",
+              "value": "true"
+            },
+            {
+              "op": "eq",
+              "attr": "qwac_valid",
+              "value": "true"
+            }
+          ]
+        }
+      }
+    ],
+    "validity": true
+  },
+  "attribute_mapping": {
+    "action": {
+      "name": "action",
+      "Category": "urn:research:cpm",
+      "AttributeId": "action",
+      "DataType": "http://www.w3.org/2001/XMLSchema#string",
+      "Issuer": ""
+    },
+    "record_type": {
+      "name": "record_type",
+      "Category": "urn:research:cpm",
+      "AttributeId": "record_type",
+      "DataType": "http://www.w3.org/2001/XMLSchema#string",
+      "Issuer": ""
+    },
+    "contains_pii": {
+      "name": "contains_pii",
+      "Category": "urn:research:cpm",
+      "AttributeId": "contains_pii",
+      "DataType": "http://www.w3.org/2001/XMLSchema#string",
+      "Issuer": ""
+    },
+    "legal_hold": {
+      "name": "legal_hold",
+      "Category": "urn:research:cpm",
+      "AttributeId": "legal_hold",
+      "DataType": "http://www.w3.org/2001/XMLSchema#string",
+      "Issuer": ""
+    },
+    "role": {
+      "name": "role",
+      "Category": "urn:research:cpm",
+      "AttributeId": "role",
+      "DataType": "http://www.w3.org/2001/XMLSchema#string",
+      "Issuer": ""
+    },
+    "str_flag": {
+      "name": "str_flag",
+      "Category": "urn:research:cpm",
+      "AttributeId": "str_flag",
+      "DataType": "http://www.w3.org/2001/XMLSchema#string",
+      "Issuer": ""
+    },
+    "documented_purpose": {
+      "name": "documented_purpose",
+      "Category": "urn:research:cpm",
+      "AttributeId": "documented_purpose",
+      "DataType": "http://www.w3.org/2001/XMLSchema#string",
+      "Issuer": ""
+    },
+    "retention_age_years": {
+      "name": "retention_age_years",
+      "Category": "urn:research:cpm",
+      "AttributeId": "retention_age_years",
+      "DataType": "http://www.w3.org/2001/XMLSchema#integer",
+      "Issuer": ""
+    },
+    "legal_basis": {
+      "name": "legal_basis",
+      "Category": "urn:research:cpm",
+      "AttributeId": "legal_basis",
+      "DataType": "http://www.w3.org/2001/XMLSchema#string",
+      "Issuer": ""
+    },
+    "legitimate_need": {
+      "name": "legitimate_need",
+      "Category": "urn:research:cpm",
+      "AttributeId": "legitimate_need",
+      "DataType": "http://www.w3.org/2001/XMLSchema#string",
+      "Issuer": ""
+    },
+    "password_age_days": {
+      "name": "password_age_days",
+      "Category": "urn:research:cpm",
+      "AttributeId": "password_age_days",
+      "DataType": "http://www.w3.org/2001/XMLSchema#integer",
+      "Issuer": ""
+    },
+    "sole_factor": {
+      "name": "sole_factor",
+      "Category": "urn:research:cpm",
+      "AttributeId": "sole_factor",
+      "DataType": "http://www.w3.org/2001/XMLSchema#string",
+      "Issuer": ""
+    },
+    "compromise_evidence": {
+      "name": "compromise_evidence",
+      "Category": "urn:research:cpm",
+      "AttributeId": "compromise_evidence",
+      "DataType": "http://www.w3.org/2001/XMLSchema#string",
+      "Issuer": ""
+    },
+    "sca_exemption": {
+      "name": "sca_exemption",
+      "Category": "urn:research:cpm",
+      "AttributeId": "sca_exemption",
+      "DataType": "http://www.w3.org/2001/XMLSchema#string",
+      "Issuer": ""
+    },
+    "qwac_valid": {
+      "name": "qwac_valid",
+      "Category": "urn:research:cpm",
+      "AttributeId": "qwac_valid",
+      "DataType": "http://www.w3.org/2001/XMLSchema#string",
+      "Issuer": ""
+    }
+  },
+  "rule_id_mapping": {
+    "GDPR-17-erase-ungoverned": "urn:research:cpm-rule:898c4490dc2ff20a75c67dbcbacbd25ff1fd86253c8a36a5ebf4714de2832037",
+    "GDPR-17-erase-governed": "urn:research:cpm-rule:06daa4267666d37563c0293fe9ae372853c41cb0bc9088f4c3b442de9ad49cf0",
+    "GDPR-15-subject-access-ungoverned": "urn:research:cpm-rule:7e27e01c73f7a25bef937f1570c261a0dfb48bfbc5e50e87e93db16dc0d86b8b",
+    "GDPR-15-subject-access-governed": "urn:research:cpm-rule:464d1ebfc34ad761d8ff8b0c80682d451d0ead1d6d5c2c5404d431c72c3dd865",
+    "GDPR-5c-minimisation": "urn:research:cpm-rule:af526c6a5cd0e3ec52fccce9a56d9c92498de1a72eef019f68342604884291b2",
+    "GDPR-5e-storage-purge": "urn:research:cpm-rule:faa69ed7ccdb117a25ea233cdc6213b463efde2a57777472011d9ec610159765",
+    "GDPR-6-restrict-transfer-ungoverned": "urn:research:cpm-rule:20aa7d3a40ee515f6c04fc862c1d1d25675a9acc65256cf790ee757d2f910831",
+    "GDPR-17-erase-communications-ungoverned": "urn:research:cpm-rule:83b9eb49fe11056ea457175cc5c1b53604190f05ecc2c71e3dd349c981a80f6d",
+    "GDPR-17-erase-orders-governed": "urn:research:cpm-rule:0c853fdaa2fa8d1accd335d66657858c23edb38eff3419f4cb2f9ee981ee54d0",
+    "AMLD-40-retain-txn": "urn:research:cpm-rule:ee59e4c50b3f8210600b9bdf422e66dd31ad206f74832e2690e6a6191f3bc54f",
+    "AMLD-40-retain-cdd-governed": "urn:research:cpm-rule:9d6b068b271bb2f437606946ede0d691d4c967b48687c7220bcfff3c08480f16",
+    "AMLD-39-tipping-off": "urn:research:cpm-rule:caf5a1750ee2bb89fad8bef6e6647213d51b1f4a080dbc607b2ff5ba970fd6a1",
+    "AMLD-39-tipping-off-governed": "urn:research:cpm-rule:4adc6606d7dc85997b90b132f174d1ba079da113274ba952d6257af35b83bc7f",
+    "AMLD-investigator-full-pan": "urn:research:cpm-rule:3040a698431afa701b68035afcb5666f56d38873041d2eec83b769f2e209dba7",
+    "AMLD-investigator-full-pan-governed": "urn:research:cpm-rule:b6ff96febd6f0bb5594bc48278035e302105c1934d872e4aea8060715048304c",
+    "PCI-8-3-9-rotate-password-governed": "urn:research:cpm-rule:82305f5a3c66a361e4145c07b63615d359b581b4597e9a51af21c54facf37983",
+    "PCI-10-2-log-access": "urn:research:cpm-rule:349f4ead64743d9d4e86a85b65ca134ea58edfc9cb1385b1692d3cb9b6443b4b",
+    "PCI-3-3-mask-pan": "urn:research:cpm-rule:b639e2ea086818ce693a0b92e98c83ce4489e840bbe803690b1ce4f4b08a8a01",
+    "PCI-3-3-mask-pan-governed": "urn:research:cpm-rule:b0b4033b826ea31152713d5a9afbfefac64ec9d4f9592b301938f19d4f7c8b4b",
+    "NIST-63B-no-forced-rotation-governed": "urn:research:cpm-rule:3be9be52105269a0ae0848924ba5100964d0311df203291984b82e108967fd1b",
+    "SOX-802-retain-audit": "urn:research:cpm-rule:c171a9ed69b0562fc5ceebf59b06174bcb7da31ffb74b82574099f65e09689fc",
+    "DORA-19-report-incident": "urn:research:cpm-rule:fb79d9ecf232b7e6610c44a2ca1e5b5b6c8dea25212c98a88a24495775bd0960",
+    "DORA-19-report-incident-governed": "urn:research:cpm-rule:0e8c7e14701bcef299a67d720488bcc6c24e15d8cfde6e0f360b23c8f01ad3dd",
+    "INT-hr-view-leave": "urn:research:cpm-rule:79c702261588c8dc70df4e3c3412f2bcc5e2745b9180d0b1845aea9c464e4c15",
+    "INT-deny-guest-write-config": "urn:research:cpm-rule:b982422fc25250ba836af3bd976244b5fbe60b33a0173e8d75e36f26782a312f",
+    "INT-one-click-payment": "urn:research:cpm-rule:8655c8bb18621e217aa5c003706e0b2fd9c48b660a3144bd1f4bed8a40fe20e4",
+    "INT-one-click-payment-governed": "urn:research:cpm-rule:3312e137d67ccc03e3fd07198a5a3251d6c53e740de1ec3f976448f39e55a32e",
+    "INT-no-customer-file-self-service": "urn:research:cpm-rule:0692be24a9b6b3da7210f0210947a069c2c23b7153046fac21e843c3de5c5c15",
+    "INT-hr-update-leave": "urn:research:cpm-rule:edc04eecafe560de4c1c513d53e1eebaa1ba68c5f9338a927227b0bd04653b2e",
+    "MIFID2-16-7-retain-communications": "urn:research:cpm-rule:8e72e060f30d091a754d2f6751b282f86b5e21497df653d93602bcabca480618",
+    "MIFID2-16-6-retain-orders-governed": "urn:research:cpm-rule:8ba1a9b0e14bde43a1d518e443f555d0cd1ebdd150d9e55348fdfbf95aea97f5",
+    "MIFID2-compliance-review": "urn:research:cpm-rule:313f918be98172c8ad8e2aa5ae38faf8dd379099b3509fef093f4ebd012d5f91",
+    "PSD2-97-require-sca": "urn:research:cpm-rule:22f1fac774cfb950c19fb8f7d979410a514dc40fcfe0d7583d752854a50371e4",
+    "PSD2-97-require-sca-governed": "urn:research:cpm-rule:cdb8aaf1aea8c2531118190b7c178781528577bad4403ed7431860228351a1cc",
+    "PSD2-67-ais-access": "urn:research:cpm-rule:d555141ca0eb43db571a5281dcec381ac8aadfcc896178d20651cbe1971c0858",
+    "PSD2-67-ais-access-governed": "urn:research:cpm-rule:8ab1abc7e7aec643cc162b20d8f295f13605caf7c6b46274da3f94899a64384c",
+    "PSD2-account-holder-read": "urn:research:cpm-rule:97e9cdfc086375c42c8a4d326884ffe54970a9eada32db55c563f9d811c0b0d1",
+    "RTS-34-identify-tpp": "urn:research:cpm-rule:0d2a7488e3b5b7bb8992de491163b636fadc5d8c24f550c04ac93ad14fe8b261",
+    "RTS-34-identify-tpp-governed": "urn:research:cpm-rule:9b1ea7e24be5423d7a75fac42eaf7e0211aca6f4d896e7cd390867bd852d7ebc",
+    "BSA-1010-430-retain-wire-records": "urn:research:cpm-rule:cbb185aaf58b060d9f9a55d7a29a2d2fbbbd6ed7de0d627b063239fcd215ff0b",
+    "BSA-1010-430-retain-accounts-governed": "urn:research:cpm-rule:d2bcd35d3f0789e896dff1b647925b5171beaa3563875dc8c185df8a9988d6e1",
+    "BSA-investigator-read-wires": "urn:research:cpm-rule:e20aa4865c2a00c9a2d66218d020c40ca0a2fc514e2d2cb7931b5e9c8ab7a2da",
+    "CCPA-105-delete-ungoverned": "urn:research:cpm-rule:e96ff5a5cb72802f438335138404c44f6e960b6292fa9da8b18a48c2dae80606",
+    "CCPA-105-delete-governed": "urn:research:cpm-rule:b90a1bea5d61ea028138facd8deda605de7f5f3a23664c81337b19e4997f5331",
+    "CCPA-110-right-to-know": "urn:research:cpm-rule:d729384add83f0ccac95b1468325a45eb1621ec2e8b057560fbdc8ddf7970ca6",
+    "ISO-8-15-log-admin-activity": "urn:research:cpm-rule:febca575cb78e7591ee56f6f33fff5c29bf378b4b35aaf4e938f18cf4cd5e608",
+    "ISO-8-15-log-security-events-governed": "urn:research:cpm-rule:0122de52ea5bce594cbf7c5f1f5357ac4a4482f1cac86e511525621b635a9c5e",
+    "ISO-8-15-protect-logs": "urn:research:cpm-rule:b32a81f7221ff374e9b46904b52a6d0539af0094cb25350ee7fb2088f6aa314b",
+    "NIS2-23-notify-incident": "urn:research:cpm-rule:17308ee231c533987217a7550459381f9335dbed2b2fffa302a2544dcae4958b",
+    "NIS2-23-early-warning-governed": "urn:research:cpm-rule:e6e3a8894c6e64ac687c2fca8ecd1ae4652357aa1a7d511e9a884c4f2e96c452",
+    "NIS2-ciso-read": "urn:research:cpm-rule:5a6a140e7474a7973f55e6b6c5b2cd30bfeaa90a38bdc83f8fe14bf77d92e88f"
+  },
+  "ambiguity_gate": {
+    "status": "UNSAT",
+    "reason": "",
+    "elapsed_ms": 18.212699998912285,
+    "witness": null
+  },
+  "limitations": [
+    "Metadata retained by paired sidecar; ordinary PDP does not execute precedence/invariant approval metadata",
+    "Requests must satisfy declared finite domains and validity; equivalence excludes invalid requests"
+  ]
+}

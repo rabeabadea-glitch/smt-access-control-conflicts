@@ -1,0 +1,27 @@
+**********   QUERY   ********
+P_1 \WEDGE D_2
+********  RESULTS   *********
+*********** Statistics from Z3 ************* 
+(:assert-upper          1
+ :datatype-accessor-ax  5
+ :datatype-occurs-check 5
+ :final-checks          1
+ :max-memory            2.32
+ :memory                2.06
+ :num-allocs            135167.00
+ :rlimit-count          89)
+SATISFIABLE
+<-----  MODEL 1 with Function Interpretations .... 
+(declare-fun |urn:corp:resource:retention-age-years| () Int) --(Interpreted as)--> 0
+That is : urn:corp:resource:retention-age-years = 0
+(declare-fun |urn:corp:resource:record-type| () (Array string_sort Bool)) --(Interpreted as)--> [audit-workpaper -> true, payment-order -> true, else -> true]
+That is : urn:corp:resource:record-type = [audit-workpaper, payment-order]
+(declare-fun |urn:corp:subject:role| () (Array string_sort Bool)) --(Interpreted as)--> [customer -> true, else -> true]
+That is : urn:corp:subject:role = [customer]
+(declare-fun |urn:oasis:names:tc:xacml:1.0:action:action-id|
+             ()
+             (Array string_sort Bool)) --(Interpreted as)--> [initiate-payment -> true, purge -> true, else -> true]
+That is : urn:oasis:names:tc:xacml:1.0:action:action-id = [initiate-payment, purge]
+------>
+Solving Time: 25.0 
+Memory: 2MB

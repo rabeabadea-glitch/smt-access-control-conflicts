@@ -1,0 +1,24 @@
+**********   QUERY   ********
+P_1 \WEDGE D_2
+********  RESULTS   *********
+*********** Statistics from Z3 ************* 
+(:datatype-accessor-ax  5
+ :datatype-occurs-check 5
+ :final-checks          1
+ :max-memory            2.32
+ :memory                2.06
+ :num-allocs            135843.00
+ :rlimit-count          81)
+SATISFIABLE
+<-----  MODEL 1 with Function Interpretations .... 
+(declare-fun |urn:corp:resource:record-type| () (Array string_sort Bool)) --(Interpreted as)--> [svc-credential -> true, payment-order -> true, else -> true]
+That is : urn:corp:resource:record-type = [svc-credential, payment-order]
+(declare-fun |urn:corp:env:sole-factor| () (Array string_sort Bool)) --(Interpreted as)--> [true -> true, else -> true]
+That is : urn:corp:env:sole-factor = [true]
+(declare-fun |urn:oasis:names:tc:xacml:1.0:action:action-id|
+             ()
+             (Array string_sort Bool)) --(Interpreted as)--> [initiate-payment -> true, force-password-change -> true, else -> true]
+That is : urn:oasis:names:tc:xacml:1.0:action:action-id = [initiate-payment, force-password-change]
+------>
+Solving Time: 26.0 
+Memory: 2MB

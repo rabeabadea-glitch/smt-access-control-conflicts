@@ -1,0 +1,28 @@
+**********   QUERY   ********
+P_1 \WEDGE D_2
+********  RESULTS   *********
+*********** Statistics from Z3 ************* 
+(:assert-lower          1
+ :assert-upper          1
+ :datatype-accessor-ax  3
+ :datatype-occurs-check 3
+ :final-checks          1
+ :max-memory            2.32
+ :memory                2.06
+ :num-allocs            132086.00
+ :rlimit-count          85)
+SATISFIABLE
+<-----  MODEL 1 with Function Interpretations .... 
+(declare-fun |urn:corp:resource:contains-pii| () (Array string_sort Bool)) --(Interpreted as)--> [true -> true, else -> true]
+That is : urn:corp:resource:contains-pii = [true]
+(declare-fun |urn:corp:resource:retention-age-years| () Int) --(Interpreted as)--> 3
+That is : urn:corp:resource:retention-age-years = 3
+(declare-fun |urn:corp:resource:record-type| () (Array string_sort Bool)) --(Interpreted as)--> [audit-workpaper -> true, else -> true]
+That is : urn:corp:resource:record-type = [audit-workpaper]
+(declare-fun |urn:oasis:names:tc:xacml:1.0:action:action-id|
+             ()
+             (Array string_sort Bool)) --(Interpreted as)--> [purge -> true, else -> true]
+That is : urn:oasis:names:tc:xacml:1.0:action:action-id = [purge]
+------>
+Solving Time: 30.0 
+Memory: 2MB

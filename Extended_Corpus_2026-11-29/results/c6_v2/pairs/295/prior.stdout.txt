@@ -1,0 +1,28 @@
+**********   QUERY   ********
+P_1 \WEDGE D_2
+********  RESULTS   *********
+*********** Statistics from Z3 ************* 
+(:datatype-accessor-ax  6
+ :datatype-occurs-check 6
+ :final-checks          1
+ :max-memory            2.32
+ :memory                2.07
+ :num-allocs            137941.00
+ :rlimit-count          89)
+SATISFIABLE
+<-----  MODEL 1 with Function Interpretations .... 
+(declare-fun |urn:corp:subject:qualified-certificate-valid|
+             ()
+             (Array string_sort Bool)) --(Interpreted as)--> [false -> true, else -> true]
+That is : urn:corp:subject:qualified-certificate-valid = [false]
+(declare-fun |urn:corp:resource:record-type| () (Array string_sort Bool)) --(Interpreted as)--> [account-data -> true, leave-request -> true, else -> true]
+That is : urn:corp:resource:record-type = [account-data, leave-request]
+(declare-fun |urn:corp:subject:role| () (Array string_sort Bool)) --(Interpreted as)--> [tpp -> true, hr-manager -> true, else -> true]
+That is : urn:corp:subject:role = [tpp, hr-manager]
+(declare-fun |urn:oasis:names:tc:xacml:1.0:action:action-id|
+             ()
+             (Array string_sort Bool)) --(Interpreted as)--> [read -> true, else -> true]
+That is : urn:oasis:names:tc:xacml:1.0:action:action-id = [read]
+------>
+Solving Time: 30.0 
+Memory: 2MB

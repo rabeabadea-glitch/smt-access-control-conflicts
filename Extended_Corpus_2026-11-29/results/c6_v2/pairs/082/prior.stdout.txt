@@ -1,0 +1,31 @@
+**********   QUERY   ********
+P_1 \WEDGE D_2
+********  RESULTS   *********
+*********** Statistics from Z3 ************* 
+(:assert-lower          1
+ :datatype-accessor-ax  5
+ :datatype-occurs-check 5
+ :final-checks          1
+ :max-memory            2.32
+ :memory                2.06
+ :num-allocs            135951.00
+ :rlimit-count          97)
+SATISFIABLE
+<-----  MODEL 1 with Function Interpretations .... 
+(declare-fun |urn:corp:resource:str-flag| () (Array string_sort Bool)) --(Interpreted as)--> [true -> true, else -> true]
+That is : urn:corp:resource:str-flag = [true]
+(declare-fun |urn:corp:resource:contains-pii| () (Array string_sort Bool)) --(Interpreted as)--> [true -> true, else -> true]
+That is : urn:corp:resource:contains-pii = [true]
+(declare-fun |urn:corp:resource:retention-age-years| () Int) --(Interpreted as)--> 3
+That is : urn:corp:resource:retention-age-years = 3
+(declare-fun |urn:corp:resource:record-type| () (Array string_sort Bool)) --(Interpreted as)--> [customer-file -> true, else -> true]
+That is : urn:corp:resource:record-type = [customer-file]
+(declare-fun |urn:corp:subject:role| () (Array string_sort Bool)) --(Interpreted as)--> [data-subject -> true, else -> true]
+That is : urn:corp:subject:role = [data-subject]
+(declare-fun |urn:oasis:names:tc:xacml:1.0:action:action-id|
+             ()
+             (Array string_sort Bool)) --(Interpreted as)--> [purge -> true, read -> true, else -> true]
+That is : urn:oasis:names:tc:xacml:1.0:action:action-id = [purge, read]
+------>
+Solving Time: 29.0 
+Memory: 2MB

@@ -1,0 +1,24 @@
+**********   QUERY   ********
+P_1 \WEDGE D_2
+********  RESULTS   *********
+*********** Statistics from Z3 ************* 
+(:datatype-accessor-ax  5
+ :datatype-occurs-check 5
+ :final-checks          1
+ :max-memory            2.32
+ :memory                2.06
+ :num-allocs            134823.00
+ :rlimit-count          77)
+SATISFIABLE
+<-----  MODEL 1 with Function Interpretations .... 
+(declare-fun |urn:corp:resource:record-type| () (Array string_sort Bool)) --(Interpreted as)--> [significant-incident-notification -> true, credential -> true, else -> true]
+That is : urn:corp:resource:record-type = [significant-incident-notification, credential]
+(declare-fun |urn:corp:env:compromise-evidence| () (Array string_sort Bool)) --(Interpreted as)--> [false -> true, else -> true]
+That is : urn:corp:env:compromise-evidence = [false]
+(declare-fun |urn:oasis:names:tc:xacml:1.0:action:action-id|
+             ()
+             (Array string_sort Bool)) --(Interpreted as)--> [transmit -> true, force-password-change -> true, else -> true]
+That is : urn:oasis:names:tc:xacml:1.0:action:action-id = [transmit, force-password-change]
+------>
+Solving Time: 24.0 
+Memory: 2MB

@@ -1,0 +1,28 @@
+**********   QUERY   ********
+P_1 \WEDGE D_2
+********  RESULTS   *********
+*********** Statistics from Z3 ************* 
+(:datatype-accessor-ax  7
+ :datatype-occurs-check 7
+ :final-checks          1
+ :max-memory            2.32
+ :memory                2.07
+ :num-allocs            139774.00
+ :rlimit-count          97)
+SATISFIABLE
+<-----  MODEL 1 with Function Interpretations .... 
+(declare-fun |urn:corp:resource:contains-pii| () (Array string_sort Bool)) --(Interpreted as)--> [true -> true, else -> true]
+That is : urn:corp:resource:contains-pii = [true]
+(declare-fun |urn:corp:resource:under-legal-hold| () (Array string_sort Bool)) --(Interpreted as)--> [false -> true, else -> true]
+That is : urn:corp:resource:under-legal-hold = [false]
+(declare-fun |urn:corp:resource:record-type| () (Array string_sort Bool)) --(Interpreted as)--> [admin-activity -> true, order-record -> true, else -> true]
+That is : urn:corp:resource:record-type = [admin-activity, order-record]
+(declare-fun |urn:corp:subject:role| () (Array string_sort Bool)) --(Interpreted as)--> [guest -> true, else -> true]
+That is : urn:corp:subject:role = [guest]
+(declare-fun |urn:oasis:names:tc:xacml:1.0:action:action-id|
+             ()
+             (Array string_sort Bool)) --(Interpreted as)--> [erase -> true, read -> true, else -> true]
+That is : urn:oasis:names:tc:xacml:1.0:action:action-id = [erase, read]
+------>
+Solving Time: 30.0 
+Memory: 2MB

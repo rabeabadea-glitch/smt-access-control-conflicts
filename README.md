@@ -21,6 +21,20 @@ This package holds the code, inputs, study scripts and raw outputs behind the re
 | `tools` | Balana batch runner (`BalanaBatch.java`, Balana 1.2.24 jars) and the OPA 1.21.2 release record with checksums |
 | `verification` | Solver checks of the proofs in the formal supplement to Chapter 4 (Section 4.1.13), and a census of public Rego policies that the thesis does not report, with their own README |
 
+## Additional evidence (top-level folders)
+
+These five folders hold the later runs that the thesis also reports. Each has its own README with the method, the measured results and the commands used.
+
+| Folder | What is in it | Thesis |
+|---|---|---|
+| `Stage2_Main_Datasets_2026-12-03` | Stage 2 (sound pruning) on every dataset: per-pair records with Z3 on every pair, including the pairs set aside, and the paired timing study with and without Stage 2 | Sections 4.1.6, 5.3 and 5.6; Tables 5.3 and 5.10 |
+| `Validity_Aware_Screening_Experiment_2026-12-02` | `validity_screen.py`, the logical prefilter of Stage 2, which the Stage 2 scripts import from this path | Section 4.1.6 |
+| `Dataset_v2_2026-11-27` | Cross-source benchmark v2: ground truth for the regulatory corpus, the HIPAA–GLBA rules transcribed from PrivacyLFP (XACML, fidelity table and the 696 generated Rego policies), the scripts that build them, and a datasheet | Section 3.3; Table 3.1 |
+| `E4_Rego_Full_Method_2026-11-29` | The complete method on HIPAA against GLBA in Rego: intake, exhaustive check, repair under both priority orders, OPA replay and the repaired Rego | Sections 5.4.2 and 5.7.2 |
+| `Extended_Corpus_2026-11-29` | The extended regulatory corpus (54 rules, 14 sources) and its case study, rule-order study, timing and comparison with the earlier XACML-SMT tool | Sections 5.4.2, 5.6 and 5.7.2 |
+
+The scripts in these folders are the ones used for these runs. Their input paths are set at the top of each script and point to the layout of the machine that ran them, so adjust those paths before running them again.
+
 ## Environment used for the final-revision studies
 
 - Linux, CPython 3.12.3

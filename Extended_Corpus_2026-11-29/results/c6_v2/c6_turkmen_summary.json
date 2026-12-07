@@ -1,0 +1,22 @@
+{
+ "eligible_pairs": 654,
+ "thesis_status": {
+  "SAT": 15,
+  "UNSAT": 639,
+  "MISSING": 0
+ },
+ "prior_status": {
+  "SAT": 654,
+  "UNSAT": 0,
+  "ERROR": 0,
+  "TIMEOUT": 0,
+  "UNRESOLVED": 0
+ },
+ "prior_answers_matching_thesis": 15,
+ "prior_wrong_answers": 639,
+ "thesis_SAT_pairs_found_by_prior": 15,
+ "prior_SAT_witnesses_replaying": 12,
+ "prior_error_messages": {},
+ "prior_seconds_median": 0.84,
+ "prior_tool_jar": "C:\\Users\\rabea\\Desktop\\master degree\\paper to publish\\Full thesis\\9_Archive\\Thesis_Development_2026-09_to_11-20\\Research_Completion\\Revision_2026_10_21\\prior_comparison\\tools\\x2s\\bin\\XACMLSMT.jar"
+}

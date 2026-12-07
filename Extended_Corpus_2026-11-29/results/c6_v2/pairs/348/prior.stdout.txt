@@ -1,0 +1,26 @@
+**********   QUERY   ********
+P_1 \WEDGE D_2
+********  RESULTS   *********
+*********** Statistics from Z3 ************* 
+(:datatype-accessor-ax  6
+ :datatype-occurs-check 6
+ :final-checks          1
+ :max-memory            2.32
+ :memory                2.06
+ :num-allocs            137238.00
+ :rlimit-count          85)
+SATISFIABLE
+<-----  MODEL 1 with Function Interpretations .... 
+(declare-fun |urn:corp:env:compromise-evidence| () (Array string_sort Bool)) --(Interpreted as)--> [false -> true, else -> true]
+That is : urn:corp:env:compromise-evidence = [false]
+(declare-fun |urn:corp:resource:record-type| () (Array string_sort Bool)) --(Interpreted as)--> [cardholder-data -> true, credential -> true, else -> true]
+That is : urn:corp:resource:record-type = [cardholder-data, credential]
+(declare-fun |urn:corp:subject:role| () (Array string_sort Bool)) --(Interpreted as)--> [support-agent -> true, else -> true]
+That is : urn:corp:subject:role = [support-agent]
+(declare-fun |urn:oasis:names:tc:xacml:1.0:action:action-id|
+             ()
+             (Array string_sort Bool)) --(Interpreted as)--> [force-password-change -> true, display-full-pan -> true, else -> true]
+That is : urn:oasis:names:tc:xacml:1.0:action:action-id = [force-password-change, display-full-pan]
+------>
+Solving Time: 25.0 
+Memory: 2MB

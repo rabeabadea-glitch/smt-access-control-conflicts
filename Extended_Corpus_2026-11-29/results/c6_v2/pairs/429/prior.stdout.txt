@@ -1,0 +1,32 @@
+**********   QUERY   ********
+P_1 \WEDGE D_2
+********  RESULTS   *********
+*********** Statistics from Z3 ************* 
+(:datatype-accessor-ax  7
+ :datatype-occurs-check 7
+ :final-checks          1
+ :max-memory            2.34
+ :memory                2.08
+ :num-allocs            141125.00
+ :rlimit-count          101)
+SATISFIABLE
+<-----  MODEL 1 with Function Interpretations .... 
+(declare-fun |urn:corp:subject:qualified-certificate-valid|
+             ()
+             (Array string_sort Bool)) --(Interpreted as)--> [true -> true, else -> true]
+That is : urn:corp:subject:qualified-certificate-valid = [true]
+(declare-fun |urn:corp:env:sole-factor| () (Array string_sort Bool)) --(Interpreted as)--> [false -> true, else -> true]
+That is : urn:corp:env:sole-factor = [false]
+(declare-fun |urn:corp:env:legal-basis| () (Array string_sort Bool)) --(Interpreted as)--> [true -> true, else -> true]
+That is : urn:corp:env:legal-basis = [true]
+(declare-fun |urn:corp:resource:record-type| () (Array string_sort Bool)) --(Interpreted as)--> [svc-credential -> true, payment-account -> true, else -> true]
+That is : urn:corp:resource:record-type = [svc-credential, payment-account]
+(declare-fun |urn:corp:subject:role| () (Array string_sort Bool)) --(Interpreted as)--> [tpp -> true, else -> true]
+That is : urn:corp:subject:role = [tpp]
+(declare-fun |urn:oasis:names:tc:xacml:1.0:action:action-id|
+             ()
+             (Array string_sort Bool)) --(Interpreted as)--> [force-password-change -> true, read -> true, else -> true]
+That is : urn:oasis:names:tc:xacml:1.0:action:action-id = [force-password-change, read]
+------>
+Solving Time: 28.0 
+Memory: 2MB

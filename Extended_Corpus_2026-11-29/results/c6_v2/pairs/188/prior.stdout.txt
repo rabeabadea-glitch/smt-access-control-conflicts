@@ -1,0 +1,27 @@
+**********   QUERY   ********
+P_1 \WEDGE D_2
+********  RESULTS   *********
+*********** Statistics from Z3 ************* 
+(:assert-lower          1
+ :datatype-accessor-ax  5
+ :datatype-occurs-check 5
+ :final-checks          1
+ :max-memory            2.32
+ :memory                2.06
+ :num-allocs            135096.00
+ :rlimit-count          93)
+SATISFIABLE
+<-----  MODEL 1 with Function Interpretations .... 
+(declare-fun |urn:corp:resource:under-legal-hold| () (Array string_sort Bool)) --(Interpreted as)--> [true -> true, else -> true]
+That is : urn:corp:resource:under-legal-hold = [true]
+(declare-fun |urn:corp:resource:record-type| () (Array string_sort Bool)) --(Interpreted as)--> [credential -> true, order-record -> true, else -> true]
+That is : urn:corp:resource:record-type = [credential, order-record]
+(declare-fun |urn:corp:env:password-age-days| () Int) --(Interpreted as)--> 91
+That is : urn:corp:env:password-age-days = 91
+(declare-fun |urn:oasis:names:tc:xacml:1.0:action:action-id|
+             ()
+             (Array string_sort Bool)) --(Interpreted as)--> [force-password-change -> true, erase -> true, else -> true]
+That is : urn:oasis:names:tc:xacml:1.0:action:action-id = [force-password-change, erase]
+------>
+Solving Time: 29.0 
+Memory: 2MB

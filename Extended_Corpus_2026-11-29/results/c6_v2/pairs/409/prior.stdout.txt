@@ -1,0 +1,28 @@
+**********   QUERY   ********
+P_1 \WEDGE D_2
+********  RESULTS   *********
+*********** Statistics from Z3 ************* 
+(:datatype-accessor-ax  7
+ :datatype-occurs-check 7
+ :final-checks          1
+ :max-memory            2.32
+ :memory                2.07
+ :num-allocs            139775.00
+ :rlimit-count          93)
+SATISFIABLE
+<-----  MODEL 1 with Function Interpretations .... 
+(declare-fun |urn:corp:env:sole-factor| () (Array string_sort Bool)) --(Interpreted as)--> [false -> true, else -> true]
+That is : urn:corp:env:sole-factor = [false]
+(declare-fun |urn:corp:env:legal-basis| () (Array string_sort Bool)) --(Interpreted as)--> [true -> true, else -> true]
+That is : urn:corp:env:legal-basis = [true]
+(declare-fun |urn:corp:resource:record-type| () (Array string_sort Bool)) --(Interpreted as)--> [account-data -> true, svc-credential -> true, else -> true]
+That is : urn:corp:resource:record-type = [account-data, svc-credential]
+(declare-fun |urn:corp:subject:role| () (Array string_sort Bool)) --(Interpreted as)--> [tpp -> true, else -> true]
+That is : urn:corp:subject:role = [tpp]
+(declare-fun |urn:oasis:names:tc:xacml:1.0:action:action-id|
+             ()
+             (Array string_sort Bool)) --(Interpreted as)--> [read -> true, force-password-change -> true, else -> true]
+That is : urn:oasis:names:tc:xacml:1.0:action:action-id = [read, force-password-change]
+------>
+Solving Time: 23.0 
+Memory: 2MB

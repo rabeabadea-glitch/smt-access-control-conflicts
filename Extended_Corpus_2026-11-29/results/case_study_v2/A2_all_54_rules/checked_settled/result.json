@@ -1,0 +1,3281 @@
+{
+  "status": "REJECTED",
+  "committed": false,
+  "operation": "bounded_refinement",
+  "selection_rule": "settled_winner_then_smallest_identifier",
+  "before_sha256": "026e5f9eaa27a5009e65df83f37175a4e7a4f0cbec60d7a0703e34beb248d0db",
+  "iterations": [
+    {
+      "iteration": 1,
+      "choice": {
+        "winner": "AMLD-39-tipping-off",
+        "loser": "GDPR-15-subject-access-ungoverned"
+      },
+      "before_sha256": "026e5f9eaa27a5009e65df83f37175a4e7a4f0cbec60d7a0703e34beb248d0db",
+      "overlap_before": {
+        "status": "SAT",
+        "reason": "",
+        "elapsed_ms": 32.35250000034284,
+        "witness": {
+          "action": "read",
+          "record_type": "customer-file",
+          "contains_pii": "true",
+          "legal_hold": "false",
+          "role": "data-subject",
+          "str_flag": "true",
+          "documented_purpose": "false",
+          "retention_age_years": 1,
+          "legal_basis": "false",
+          "legitimate_need": "false",
+          "password_age_days": 89,
+          "sole_factor": "false",
+          "compromise_evidence": "false",
+          "sca_exemption": "false",
+          "qwac_valid": "false"
+        },
+        "pair": [
+          "GDPR-15-subject-access-ungoverned",
+          "AMLD-39-tipping-off"
+        ],
+        "governed": true
+      },
+      "checks": {
+        "loser_nonempty": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 34.3393000002834,
+          "witness": {
+            "action": "read",
+            "record_type": "customer-file",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "data-subject",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        },
+        "outside_overlap_removed": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 31.6925999995874,
+          "witness": null
+        },
+        "pair_after": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 34.08610000042245,
+          "witness": null,
+          "pair": [
+            "GDPR-15-subject-access-ungoverned",
+            "AMLD-39-tipping-off"
+          ],
+          "governed": true
+        },
+        "contract_violation_nonexpansion": [
+          {
+            "id": "F1-retain-transaction-records",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 36.990099999457016,
+              "witness": null
+            }
+          },
+          {
+            "id": "F1-erase-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 64.1154999993887,
+              "witness": null
+            }
+          },
+          {
+            "id": "F4-no-tipping-off",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 44.67350000049919,
+              "witness": null
+            }
+          },
+          {
+            "id": "F4-subject-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 40.45920000135084,
+              "witness": null
+            }
+          },
+          {
+            "id": "F5-investigator-full-pan",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 31.66600000076869,
+              "witness": null
+            }
+          },
+          {
+            "id": "F3-log-chd-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 30.740199999854667,
+              "witness": null
+            }
+          },
+          {
+            "id": "F6-retain-audit-workpapers",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 46.150699999998324,
+              "witness": null
+            }
+          },
+          {
+            "id": "F7-report-incident",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 38.48410000136937,
+              "witness": null
+            }
+          },
+          {
+            "id": "INT-guest-no-config-write",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 29.681300000447663,
+              "witness": null
+            }
+          },
+          {
+            "id": "F8-retain-communications",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 47.01770000065153,
+              "witness": null
+            }
+          },
+          {
+            "id": "F8-erase-communications-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 39.772699999957695,
+              "witness": null
+            }
+          },
+          {
+            "id": "F9-sca-required",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 39.01430000041728,
+              "witness": null
+            }
+          },
+          {
+            "id": "F9-authenticated-payment",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 30.35479999925883,
+              "witness": null
+            }
+          },
+          {
+            "id": "F10-retain-wire-records",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 34.551699998701224,
+              "witness": null
+            }
+          },
+          {
+            "id": "F10-delete-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 31.6181999987748,
+              "witness": null
+            }
+          },
+          {
+            "id": "F11-minimise-admin-logs",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 41.12700000041514,
+              "witness": null
+            }
+          },
+          {
+            "id": "F11-log-admin-activity",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 37.031699999715784,
+              "witness": null
+            }
+          },
+          {
+            "id": "F13-mask-pan-for-support",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 35.34299999955692,
+              "witness": null
+            }
+          },
+          {
+            "id": "F14-notify-significant-incident",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 34.311600000364706,
+              "witness": null
+            }
+          },
+          {
+            "id": "F15-identify-tpp",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 32.29339999961667,
+              "witness": null
+            }
+          },
+          {
+            "id": "F15-ais-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 61.35710000125982,
+              "witness": null
+            }
+          }
+        ]
+      },
+      "after_sha256": "1f82f6423d85619c0e4d6c96deb0845442e48b016aeb2f7ecb924684b3c6d63f"
+    },
+    {
+      "iteration": 2,
+      "choice": {
+        "winner": "AMLD-40-retain-txn",
+        "loser": "GDPR-17-erase-ungoverned"
+      },
+      "before_sha256": "1f82f6423d85619c0e4d6c96deb0845442e48b016aeb2f7ecb924684b3c6d63f",
+      "overlap_before": {
+        "status": "SAT",
+        "reason": "",
+        "elapsed_ms": 47.71660000005795,
+        "witness": {
+          "action": "erase",
+          "record_type": "transaction-record",
+          "contains_pii": "true",
+          "legal_hold": "false",
+          "role": "account-holder",
+          "str_flag": "false",
+          "documented_purpose": "false",
+          "retention_age_years": 1,
+          "legal_basis": "false",
+          "legitimate_need": "false",
+          "password_age_days": 89,
+          "sole_factor": "false",
+          "compromise_evidence": "false",
+          "sca_exemption": "false",
+          "qwac_valid": "false"
+        },
+        "pair": [
+          "GDPR-17-erase-ungoverned",
+          "AMLD-40-retain-txn"
+        ],
+        "governed": true
+      },
+      "checks": {
+        "loser_nonempty": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 53.157400001509814,
+          "witness": {
+            "action": "erase",
+            "record_type": "transaction-record",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 5,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        },
+        "outside_overlap_removed": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 43.261599999823375,
+          "witness": null
+        },
+        "pair_after": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 36.4279000004899,
+          "witness": null,
+          "pair": [
+            "GDPR-17-erase-ungoverned",
+            "AMLD-40-retain-txn"
+          ],
+          "governed": true
+        },
+        "contract_violation_nonexpansion": [
+          {
+            "id": "F1-retain-transaction-records",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 40.70280000087223,
+              "witness": null
+            }
+          },
+          {
+            "id": "F1-erase-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 37.924099999145255,
+              "witness": null
+            }
+          },
+          {
+            "id": "F4-no-tipping-off",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 31.569800001307158,
+              "witness": null
+            }
+          },
+          {
+            "id": "F4-subject-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 36.317699999926845,
+              "witness": null
+            }
+          },
+          {
+            "id": "F5-investigator-full-pan",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 30.56069999911415,
+              "witness": null
+            }
+          },
+          {
+            "id": "F3-log-chd-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 31.166699998721015,
+              "witness": null
+            }
+          },
+          {
+            "id": "F6-retain-audit-workpapers",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 33.18310000031488,
+              "witness": null
+            }
+          },
+          {
+            "id": "F7-report-incident",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 33.18380000018806,
+              "witness": null
+            }
+          },
+          {
+            "id": "INT-guest-no-config-write",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 37.253899999996065,
+              "witness": null
+            }
+          },
+          {
+            "id": "F8-retain-communications",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 30.354099999385653,
+              "witness": null
+            }
+          },
+          {
+            "id": "F8-erase-communications-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 31.167099999947823,
+              "witness": null
+            }
+          },
+          {
+            "id": "F9-sca-required",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 37.197999999989406,
+              "witness": null
+            }
+          },
+          {
+            "id": "F9-authenticated-payment",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 61.073799999576295,
+              "witness": null
+            }
+          },
+          {
+            "id": "F10-retain-wire-records",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 45.68449999896984,
+              "witness": null
+            }
+          },
+          {
+            "id": "F10-delete-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 38.485699999000644,
+              "witness": null
+            }
+          },
+          {
+            "id": "F11-minimise-admin-logs",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 33.49680000064836,
+              "witness": null
+            }
+          },
+          {
+            "id": "F11-log-admin-activity",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 34.35499999977765,
+              "witness": null
+            }
+          },
+          {
+            "id": "F13-mask-pan-for-support",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 43.0661999998847,
+              "witness": null
+            }
+          },
+          {
+            "id": "F14-notify-significant-incident",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 42.886699999144184,
+              "witness": null
+            }
+          },
+          {
+            "id": "F15-identify-tpp",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 25.321700000858982,
+              "witness": null
+            }
+          },
+          {
+            "id": "F15-ais-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 24.93230000072799,
+              "witness": null
+            }
+          }
+        ]
+      },
+      "after_sha256": "0d58f158b50a69790191a0ab31e1cc4dc630e13a3949fc0e4ba6a204c84936e9"
+    },
+    {
+      "iteration": 3,
+      "choice": {
+        "winner": "AMLD-investigator-full-pan",
+        "loser": "PCI-3-3-mask-pan"
+      },
+      "before_sha256": "0d58f158b50a69790191a0ab31e1cc4dc630e13a3949fc0e4ba6a204c84936e9",
+      "overlap_before": {
+        "status": "SAT",
+        "reason": "",
+        "elapsed_ms": 65.07740000051854,
+        "witness": {
+          "action": "display-full-pan",
+          "record_type": "cardholder-data",
+          "contains_pii": "true",
+          "legal_hold": "false",
+          "role": "investigator",
+          "str_flag": "false",
+          "documented_purpose": "false",
+          "retention_age_years": 1,
+          "legal_basis": "false",
+          "legitimate_need": "false",
+          "password_age_days": 89,
+          "sole_factor": "false",
+          "compromise_evidence": "false",
+          "sca_exemption": "false",
+          "qwac_valid": "false"
+        },
+        "pair": [
+          "AMLD-investigator-full-pan",
+          "PCI-3-3-mask-pan"
+        ],
+        "governed": true
+      },
+      "checks": {
+        "loser_nonempty": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 46.51250000097207,
+          "witness": {
+            "action": "display-full-pan",
+            "record_type": "cardholder-data",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        },
+        "outside_overlap_removed": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 29.472199999872828,
+          "witness": null
+        },
+        "pair_after": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 27.471299999888288,
+          "witness": null,
+          "pair": [
+            "PCI-3-3-mask-pan",
+            "AMLD-investigator-full-pan"
+          ],
+          "governed": true
+        },
+        "contract_violation_nonexpansion": [
+          {
+            "id": "F1-retain-transaction-records",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 40.19469999911962,
+              "witness": null
+            }
+          },
+          {
+            "id": "F1-erase-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 31.995700001061778,
+              "witness": null
+            }
+          },
+          {
+            "id": "F4-no-tipping-off",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 26.818799999091425,
+              "witness": null
+            }
+          },
+          {
+            "id": "F4-subject-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 40.686000000278,
+              "witness": null
+            }
+          },
+          {
+            "id": "F5-investigator-full-pan",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 34.183399999164976,
+              "witness": null
+            }
+          },
+          {
+            "id": "F3-log-chd-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 34.28569999960018,
+              "witness": null
+            }
+          },
+          {
+            "id": "F6-retain-audit-workpapers",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 29.054700000415323,
+              "witness": null
+            }
+          },
+          {
+            "id": "F7-report-incident",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 31.34680000039225,
+              "witness": null
+            }
+          },
+          {
+            "id": "INT-guest-no-config-write",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 34.22109999883105,
+              "witness": null
+            }
+          },
+          {
+            "id": "F8-retain-communications",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 38.191800000277,
+              "witness": null
+            }
+          },
+          {
+            "id": "F8-erase-communications-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 63.069699999687145,
+              "witness": null
+            }
+          },
+          {
+            "id": "F9-sca-required",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 27.483400001074187,
+              "witness": null
+            }
+          },
+          {
+            "id": "F9-authenticated-payment",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 33.26629999901343,
+              "witness": null
+            }
+          },
+          {
+            "id": "F10-retain-wire-records",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 25.608900001316215,
+              "witness": null
+            }
+          },
+          {
+            "id": "F10-delete-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 26.161399999182322,
+              "witness": null
+            }
+          },
+          {
+            "id": "F11-minimise-admin-logs",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 35.3333000002749,
+              "witness": null
+            }
+          },
+          {
+            "id": "F11-log-admin-activity",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 24.256900000182213,
+              "witness": null
+            }
+          },
+          {
+            "id": "F13-mask-pan-for-support",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 33.3957000002556,
+              "witness": null
+            }
+          },
+          {
+            "id": "F14-notify-significant-incident",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 40.64250000010361,
+              "witness": null
+            }
+          },
+          {
+            "id": "F15-identify-tpp",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 40.09840000071563,
+              "witness": null
+            }
+          },
+          {
+            "id": "F15-ais-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 37.17350000079023,
+              "witness": null
+            }
+          }
+        ]
+      },
+      "after_sha256": "8f6b4ad936d5e1d7ec9fec95ad0ca9fa479f483280adcf57fb8be73ff66becf7"
+    },
+    {
+      "iteration": 4,
+      "choice": {
+        "winner": "BSA-1010-430-retain-wire-records",
+        "loser": "CCPA-105-delete-ungoverned"
+      },
+      "before_sha256": "8f6b4ad936d5e1d7ec9fec95ad0ca9fa479f483280adcf57fb8be73ff66becf7",
+      "overlap_before": {
+        "status": "SAT",
+        "reason": "",
+        "elapsed_ms": 41.567500000383006,
+        "witness": {
+          "action": "erase",
+          "record_type": "wire-transfer-record",
+          "contains_pii": "true",
+          "legal_hold": "false",
+          "role": "account-holder",
+          "str_flag": "false",
+          "documented_purpose": "false",
+          "retention_age_years": 1,
+          "legal_basis": "false",
+          "legitimate_need": "false",
+          "password_age_days": 89,
+          "sole_factor": "false",
+          "compromise_evidence": "false",
+          "sca_exemption": "false",
+          "qwac_valid": "false"
+        },
+        "pair": [
+          "BSA-1010-430-retain-wire-records",
+          "CCPA-105-delete-ungoverned"
+        ],
+        "governed": true
+      },
+      "checks": {
+        "loser_nonempty": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 44.43539999920176,
+          "witness": {
+            "action": "erase",
+            "record_type": "wire-transfer-record",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 5,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        },
+        "outside_overlap_removed": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 35.993299999972805,
+          "witness": null
+        },
+        "pair_after": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 37.65500000008615,
+          "witness": null,
+          "pair": [
+            "CCPA-105-delete-ungoverned",
+            "BSA-1010-430-retain-wire-records"
+          ],
+          "governed": true
+        },
+        "contract_violation_nonexpansion": [
+          {
+            "id": "F1-retain-transaction-records",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 43.646099999023136,
+              "witness": null
+            }
+          },
+          {
+            "id": "F1-erase-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 48.68799999894691,
+              "witness": null
+            }
+          },
+          {
+            "id": "F4-no-tipping-off",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 42.68670000055863,
+              "witness": null
+            }
+          },
+          {
+            "id": "F4-subject-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 73.82680000046093,
+              "witness": null
+            }
+          },
+          {
+            "id": "F5-investigator-full-pan",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 44.53360000115936,
+              "witness": null
+            }
+          },
+          {
+            "id": "F3-log-chd-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 44.20130000107747,
+              "witness": null
+            }
+          },
+          {
+            "id": "F6-retain-audit-workpapers",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 35.7495000007475,
+              "witness": null
+            }
+          },
+          {
+            "id": "F7-report-incident",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 38.81279999950493,
+              "witness": null
+            }
+          },
+          {
+            "id": "INT-guest-no-config-write",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 34.697099999903,
+              "witness": null
+            }
+          },
+          {
+            "id": "F8-retain-communications",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 30.268599999544676,
+              "witness": null
+            }
+          },
+          {
+            "id": "F8-erase-communications-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 23.875900000348338,
+              "witness": null
+            }
+          },
+          {
+            "id": "F9-sca-required",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 31.164199999693665,
+              "witness": null
+            }
+          },
+          {
+            "id": "F9-authenticated-payment",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 23.568900000100257,
+              "witness": null
+            }
+          },
+          {
+            "id": "F10-retain-wire-records",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 29.61689999938244,
+              "witness": null
+            }
+          },
+          {
+            "id": "F10-delete-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 29.748700000709505,
+              "witness": null
+            }
+          },
+          {
+            "id": "F11-minimise-admin-logs",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 29.506699998819386,
+              "witness": null
+            }
+          },
+          {
+            "id": "F11-log-admin-activity",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 42.20619999978226,
+              "witness": null
+            }
+          },
+          {
+            "id": "F13-mask-pan-for-support",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 42.032699999253964,
+              "witness": null
+            }
+          },
+          {
+            "id": "F14-notify-significant-incident",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 31.83340000032331,
+              "witness": null
+            }
+          },
+          {
+            "id": "F15-identify-tpp",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 32.97010000096634,
+              "witness": null
+            }
+          },
+          {
+            "id": "F15-ais-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 28.832100000727223,
+              "witness": null
+            }
+          }
+        ]
+      },
+      "after_sha256": "2eddad5cd7663d97f28dafe9a61e378140e02626693713bc8d149b4fbf43ae52"
+    },
+    {
+      "iteration": 5,
+      "choice": {
+        "winner": "DORA-19-report-incident",
+        "loser": "GDPR-6-restrict-transfer-ungoverned"
+      },
+      "before_sha256": "2eddad5cd7663d97f28dafe9a61e378140e02626693713bc8d149b4fbf43ae52",
+      "overlap_before": {
+        "status": "SAT",
+        "reason": "",
+        "elapsed_ms": 55.87089999971795,
+        "witness": {
+          "action": "transmit",
+          "record_type": "incident-report",
+          "contains_pii": "true",
+          "legal_hold": "false",
+          "role": "account-holder",
+          "str_flag": "false",
+          "documented_purpose": "false",
+          "retention_age_years": 1,
+          "legal_basis": "false",
+          "legitimate_need": "false",
+          "password_age_days": 89,
+          "sole_factor": "false",
+          "compromise_evidence": "false",
+          "sca_exemption": "false",
+          "qwac_valid": "false"
+        },
+        "pair": [
+          "GDPR-6-restrict-transfer-ungoverned",
+          "DORA-19-report-incident"
+        ],
+        "governed": true
+      },
+      "checks": {
+        "loser_nonempty": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 41.60120000051393,
+          "witness": {
+            "action": "transmit",
+            "record_type": "account-data",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        },
+        "outside_overlap_removed": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 34.703999999692314,
+          "witness": null
+        },
+        "pair_after": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 30.750700001590303,
+          "witness": null,
+          "pair": [
+            "GDPR-6-restrict-transfer-ungoverned",
+            "DORA-19-report-incident"
+          ],
+          "governed": true
+        },
+        "contract_violation_nonexpansion": [
+          {
+            "id": "F1-retain-transaction-records",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 37.94689999995171,
+              "witness": null
+            }
+          },
+          {
+            "id": "F1-erase-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 30.799099999057944,
+              "witness": null
+            }
+          },
+          {
+            "id": "F4-no-tipping-off",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 30.346400000780704,
+              "witness": null
+            }
+          },
+          {
+            "id": "F4-subject-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 24.302799998622504,
+              "witness": null
+            }
+          },
+          {
+            "id": "F5-investigator-full-pan",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 31.543699999019736,
+              "witness": null
+            }
+          },
+          {
+            "id": "F3-log-chd-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 31.833700000788667,
+              "witness": null
+            }
+          },
+          {
+            "id": "F6-retain-audit-workpapers",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 26.618599998982972,
+              "witness": null
+            }
+          },
+          {
+            "id": "F7-report-incident",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 32.23509999952512,
+              "witness": null
+            }
+          },
+          {
+            "id": "INT-guest-no-config-write",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 46.324299999469076,
+              "witness": null
+            }
+          },
+          {
+            "id": "F8-retain-communications",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 42.685300000812276,
+              "witness": null
+            }
+          },
+          {
+            "id": "F8-erase-communications-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 39.29199999947741,
+              "witness": null
+            }
+          },
+          {
+            "id": "F9-sca-required",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 51.652500000272994,
+              "witness": null
+            }
+          },
+          {
+            "id": "F9-authenticated-payment",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 33.066100000723964,
+              "witness": null
+            }
+          },
+          {
+            "id": "F10-retain-wire-records",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 42.85560000062105,
+              "witness": null
+            }
+          },
+          {
+            "id": "F10-delete-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 51.514500000848784,
+              "witness": null
+            }
+          },
+          {
+            "id": "F11-minimise-admin-logs",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 37.967300000673276,
+              "witness": null
+            }
+          },
+          {
+            "id": "F11-log-admin-activity",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 28.047199999491568,
+              "witness": null
+            }
+          },
+          {
+            "id": "F13-mask-pan-for-support",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 28.51829999963229,
+              "witness": null
+            }
+          },
+          {
+            "id": "F14-notify-significant-incident",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 34.1337999998359,
+              "witness": null
+            }
+          },
+          {
+            "id": "F15-identify-tpp",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 47.756800000570365,
+              "witness": null
+            }
+          },
+          {
+            "id": "F15-ais-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 32.18109999943408,
+              "witness": null
+            }
+          }
+        ]
+      },
+      "after_sha256": "40120ceecd5331192cb285b6b5ea8dba2a852026d25dc62b2765057239d136e0"
+    },
+    {
+      "iteration": 6,
+      "choice": {
+        "winner": "GDPR-15-subject-access-ungoverned",
+        "loser": "INT-no-customer-file-self-service"
+      },
+      "before_sha256": "40120ceecd5331192cb285b6b5ea8dba2a852026d25dc62b2765057239d136e0",
+      "overlap_before": {
+        "status": "SAT",
+        "reason": "",
+        "elapsed_ms": 47.53820000041742,
+        "witness": {
+          "action": "read",
+          "record_type": "customer-file",
+          "contains_pii": "true",
+          "legal_hold": "false",
+          "role": "data-subject",
+          "str_flag": "false",
+          "documented_purpose": "false",
+          "retention_age_years": 1,
+          "legal_basis": "false",
+          "legitimate_need": "false",
+          "password_age_days": 89,
+          "sole_factor": "false",
+          "compromise_evidence": "false",
+          "sca_exemption": "false",
+          "qwac_valid": "false"
+        },
+        "pair": [
+          "GDPR-15-subject-access-ungoverned",
+          "INT-no-customer-file-self-service"
+        ],
+        "governed": true
+      },
+      "checks": {
+        "loser_nonempty": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 30.30350000153703,
+          "witness": {
+            "action": "read",
+            "record_type": "customer-file",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "data-subject",
+            "str_flag": "true",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        },
+        "outside_overlap_removed": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 28.58839999862539,
+          "witness": null
+        },
+        "pair_after": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 27.17829999892274,
+          "witness": null,
+          "pair": [
+            "INT-no-customer-file-self-service",
+            "GDPR-15-subject-access-ungoverned"
+          ],
+          "governed": true
+        },
+        "contract_violation_nonexpansion": [
+          {
+            "id": "F1-retain-transaction-records",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 30.544699999154545,
+              "witness": null
+            }
+          },
+          {
+            "id": "F1-erase-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 25.81330000066373,
+              "witness": null
+            }
+          },
+          {
+            "id": "F4-no-tipping-off",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 31.718899999759742,
+              "witness": null
+            }
+          },
+          {
+            "id": "F4-subject-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 24.931599999035825,
+              "witness": null
+            }
+          },
+          {
+            "id": "F5-investigator-full-pan",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 42.291399999157875,
+              "witness": null
+            }
+          },
+          {
+            "id": "F3-log-chd-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 63.853100000415,
+              "witness": null
+            }
+          },
+          {
+            "id": "F6-retain-audit-workpapers",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 43.28910000003816,
+              "witness": null
+            }
+          },
+          {
+            "id": "F7-report-incident",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 37.75810000115598,
+              "witness": null
+            }
+          },
+          {
+            "id": "INT-guest-no-config-write",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 42.07909999968251,
+              "witness": null
+            }
+          },
+          {
+            "id": "F8-retain-communications",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 51.69150000074296,
+              "witness": null
+            }
+          },
+          {
+            "id": "F8-erase-communications-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 25.61740000055579,
+              "witness": null
+            }
+          },
+          {
+            "id": "F9-sca-required",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 29.671400001461734,
+              "witness": null
+            }
+          },
+          {
+            "id": "F9-authenticated-payment",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 33.32399999999325,
+              "witness": null
+            }
+          },
+          {
+            "id": "F10-retain-wire-records",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 32.39159999975527,
+              "witness": null
+            }
+          },
+          {
+            "id": "F10-delete-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 38.185499999599415,
+              "witness": null
+            }
+          },
+          {
+            "id": "F11-minimise-admin-logs",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 37.46289999980945,
+              "witness": null
+            }
+          },
+          {
+            "id": "F11-log-admin-activity",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 31.51639999850886,
+              "witness": null
+            }
+          },
+          {
+            "id": "F13-mask-pan-for-support",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 29.22990000115533,
+              "witness": null
+            }
+          },
+          {
+            "id": "F14-notify-significant-incident",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 32.46670000044105,
+              "witness": null
+            }
+          },
+          {
+            "id": "F15-identify-tpp",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 28.323900000032154,
+              "witness": null
+            }
+          },
+          {
+            "id": "F15-ais-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 53.307399999539484,
+              "witness": null
+            }
+          }
+        ]
+      },
+      "after_sha256": "f32323493fdd26c9fb28078d299008d765d0675adee9a6f945b487672bb76bdc"
+    },
+    {
+      "iteration": 7,
+      "choice": {
+        "winner": "MIFID2-16-7-retain-communications",
+        "loser": "GDPR-17-erase-communications-ungoverned"
+      },
+      "before_sha256": "f32323493fdd26c9fb28078d299008d765d0675adee9a6f945b487672bb76bdc",
+      "overlap_before": {
+        "status": "SAT",
+        "reason": "",
+        "elapsed_ms": 45.99190000044473,
+        "witness": {
+          "action": "erase",
+          "record_type": "trade-communication",
+          "contains_pii": "true",
+          "legal_hold": "false",
+          "role": "account-holder",
+          "str_flag": "false",
+          "documented_purpose": "false",
+          "retention_age_years": 1,
+          "legal_basis": "false",
+          "legitimate_need": "false",
+          "password_age_days": 89,
+          "sole_factor": "false",
+          "compromise_evidence": "false",
+          "sca_exemption": "false",
+          "qwac_valid": "false"
+        },
+        "pair": [
+          "GDPR-17-erase-communications-ungoverned",
+          "MIFID2-16-7-retain-communications"
+        ],
+        "governed": true
+      },
+      "checks": {
+        "loser_nonempty": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 32.75450000001001,
+          "witness": {
+            "action": "erase",
+            "record_type": "trade-communication",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 5,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        },
+        "outside_overlap_removed": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 26.42990000094869,
+          "witness": null
+        },
+        "pair_after": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 26.81549999942945,
+          "witness": null,
+          "pair": [
+            "GDPR-17-erase-communications-ungoverned",
+            "MIFID2-16-7-retain-communications"
+          ],
+          "governed": true
+        },
+        "contract_violation_nonexpansion": [
+          {
+            "id": "F1-retain-transaction-records",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 31.14599999935308,
+              "witness": null
+            }
+          },
+          {
+            "id": "F1-erase-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 30.697899999722722,
+              "witness": null
+            }
+          },
+          {
+            "id": "F4-no-tipping-off",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 35.644699999465956,
+              "witness": null
+            }
+          },
+          {
+            "id": "F4-subject-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 33.01169999940612,
+              "witness": null
+            }
+          },
+          {
+            "id": "F5-investigator-full-pan",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 24.434700000711018,
+              "witness": null
+            }
+          },
+          {
+            "id": "F3-log-chd-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 27.89649999976973,
+              "witness": null
+            }
+          },
+          {
+            "id": "F6-retain-audit-workpapers",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 36.19550000075833,
+              "witness": null
+            }
+          },
+          {
+            "id": "F7-report-incident",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 60.25020000015502,
+              "witness": null
+            }
+          },
+          {
+            "id": "INT-guest-no-config-write",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 45.323199999984354,
+              "witness": null
+            }
+          },
+          {
+            "id": "F8-retain-communications",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 38.4836000012001,
+              "witness": null
+            }
+          },
+          {
+            "id": "F8-erase-communications-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 30.556200001228717,
+              "witness": null
+            }
+          },
+          {
+            "id": "F9-sca-required",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 64.21679999948537,
+              "witness": null
+            }
+          },
+          {
+            "id": "F9-authenticated-payment",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 45.04069999893545,
+              "witness": null
+            }
+          },
+          {
+            "id": "F10-retain-wire-records",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 42.569299999740906,
+              "witness": null
+            }
+          },
+          {
+            "id": "F10-delete-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 52.74719999943045,
+              "witness": null
+            }
+          },
+          {
+            "id": "F11-minimise-admin-logs",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 28.061999999408727,
+              "witness": null
+            }
+          },
+          {
+            "id": "F11-log-admin-activity",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 26.859999999942374,
+              "witness": null
+            }
+          },
+          {
+            "id": "F13-mask-pan-for-support",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 29.642899999089423,
+              "witness": null
+            }
+          },
+          {
+            "id": "F14-notify-significant-incident",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 30.11069999956817,
+              "witness": null
+            }
+          },
+          {
+            "id": "F15-identify-tpp",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 27.193899999474525,
+              "witness": null
+            }
+          },
+          {
+            "id": "F15-ais-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 33.91080000073998,
+              "witness": null
+            }
+          }
+        ]
+      },
+      "after_sha256": "15bb484e89bc91f2e2a52ee94a26ea2b47479281af978d5a8ca1f5145612f448"
+    },
+    {
+      "iteration": 8,
+      "choice": {
+        "winner": "NIS2-23-notify-incident",
+        "loser": "GDPR-6-restrict-transfer-ungoverned"
+      },
+      "before_sha256": "15bb484e89bc91f2e2a52ee94a26ea2b47479281af978d5a8ca1f5145612f448",
+      "overlap_before": {
+        "status": "SAT",
+        "reason": "",
+        "elapsed_ms": 31.64230000038515,
+        "witness": {
+          "action": "transmit",
+          "record_type": "significant-incident-notification",
+          "contains_pii": "true",
+          "legal_hold": "false",
+          "role": "account-holder",
+          "str_flag": "false",
+          "documented_purpose": "false",
+          "retention_age_years": 1,
+          "legal_basis": "false",
+          "legitimate_need": "false",
+          "password_age_days": 89,
+          "sole_factor": "false",
+          "compromise_evidence": "false",
+          "sca_exemption": "false",
+          "qwac_valid": "false"
+        },
+        "pair": [
+          "GDPR-6-restrict-transfer-ungoverned",
+          "NIS2-23-notify-incident"
+        ],
+        "governed": true
+      },
+      "checks": {
+        "loser_nonempty": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 33.9533999995183,
+          "witness": {
+            "action": "transmit",
+            "record_type": "account-data",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        },
+        "outside_overlap_removed": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 42.678499999965425,
+          "witness": null
+        },
+        "pair_after": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 38.20900000027905,
+          "witness": null,
+          "pair": [
+            "GDPR-6-restrict-transfer-ungoverned",
+            "NIS2-23-notify-incident"
+          ],
+          "governed": true
+        },
+        "contract_violation_nonexpansion": [
+          {
+            "id": "F1-retain-transaction-records",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 37.778899999466375,
+              "witness": null
+            }
+          },
+          {
+            "id": "F1-erase-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 49.32069999995292,
+              "witness": null
+            }
+          },
+          {
+            "id": "F4-no-tipping-off",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 60.8087999989948,
+              "witness": null
+            }
+          },
+          {
+            "id": "F4-subject-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 49.0817000008974,
+              "witness": null
+            }
+          },
+          {
+            "id": "F5-investigator-full-pan",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 45.81480000160809,
+              "witness": null
+            }
+          },
+          {
+            "id": "F3-log-chd-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 46.80970000117668,
+              "witness": null
+            }
+          },
+          {
+            "id": "F6-retain-audit-workpapers",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 60.93899999905261,
+              "witness": null
+            }
+          },
+          {
+            "id": "F7-report-incident",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 58.407500000612345,
+              "witness": null
+            }
+          },
+          {
+            "id": "INT-guest-no-config-write",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 29.30250000099477,
+              "witness": null
+            }
+          },
+          {
+            "id": "F8-retain-communications",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 27.159999999639695,
+              "witness": null
+            }
+          },
+          {
+            "id": "F8-erase-communications-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 50.63259999951697,
+              "witness": null
+            }
+          },
+          {
+            "id": "F9-sca-required",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 35.39959999943676,
+              "witness": null
+            }
+          },
+          {
+            "id": "F9-authenticated-payment",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 48.335299999962444,
+              "witness": null
+            }
+          },
+          {
+            "id": "F10-retain-wire-records",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 47.76329999913287,
+              "witness": null
+            }
+          },
+          {
+            "id": "F10-delete-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 42.184500000075786,
+              "witness": null
+            }
+          },
+          {
+            "id": "F11-minimise-admin-logs",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 36.63360000064131,
+              "witness": null
+            }
+          },
+          {
+            "id": "F11-log-admin-activity",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 45.204500000181724,
+              "witness": null
+            }
+          },
+          {
+            "id": "F13-mask-pan-for-support",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 37.59959999842977,
+              "witness": null
+            }
+          },
+          {
+            "id": "F14-notify-significant-incident",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 49.42280000068422,
+              "witness": null
+            }
+          },
+          {
+            "id": "F15-identify-tpp",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 50.75050000050396,
+              "witness": null
+            }
+          },
+          {
+            "id": "F15-ais-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 41.52009999961592,
+              "witness": null
+            }
+          }
+        ]
+      },
+      "after_sha256": "376e315b19deb120f451f619baff853b5e1c8a53500b1b5ffbbf8fd8decfb87b"
+    },
+    {
+      "iteration": 9,
+      "choice": {
+        "winner": "PCI-10-2-log-access",
+        "loser": "GDPR-5c-minimisation"
+      },
+      "before_sha256": "376e315b19deb120f451f619baff853b5e1c8a53500b1b5ffbbf8fd8decfb87b",
+      "overlap_before": {
+        "status": "SAT",
+        "reason": "",
+        "elapsed_ms": 32.87600000112434,
+        "witness": {
+          "action": "log",
+          "record_type": "chd-access-event",
+          "contains_pii": "true",
+          "legal_hold": "false",
+          "role": "account-holder",
+          "str_flag": "false",
+          "documented_purpose": "false",
+          "retention_age_years": 1,
+          "legal_basis": "false",
+          "legitimate_need": "false",
+          "password_age_days": 89,
+          "sole_factor": "false",
+          "compromise_evidence": "false",
+          "sca_exemption": "false",
+          "qwac_valid": "false"
+        },
+        "pair": [
+          "GDPR-5c-minimisation",
+          "PCI-10-2-log-access"
+        ],
+        "governed": true
+      },
+      "checks": {
+        "loser_nonempty": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 39.107599999624654,
+          "witness": {
+            "action": "log",
+            "record_type": "account-data",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        },
+        "outside_overlap_removed": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 31.85940000003029,
+          "witness": null
+        },
+        "pair_after": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 28.66129999893019,
+          "witness": null,
+          "pair": [
+            "GDPR-5c-minimisation",
+            "PCI-10-2-log-access"
+          ],
+          "governed": true
+        },
+        "contract_violation_nonexpansion": [
+          {
+            "id": "F1-retain-transaction-records",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 33.28159999909985,
+              "witness": null
+            }
+          },
+          {
+            "id": "F1-erase-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 37.52549999990151,
+              "witness": null
+            }
+          },
+          {
+            "id": "F4-no-tipping-off",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 25.729499999215477,
+              "witness": null
+            }
+          },
+          {
+            "id": "F4-subject-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 28.68080000007467,
+              "witness": null
+            }
+          },
+          {
+            "id": "F5-investigator-full-pan",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 29.649500000232365,
+              "witness": null
+            }
+          },
+          {
+            "id": "F3-log-chd-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 29.9819000010757,
+              "witness": null
+            }
+          },
+          {
+            "id": "F6-retain-audit-workpapers",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 46.844700000292505,
+              "witness": null
+            }
+          },
+          {
+            "id": "F7-report-incident",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 35.65080000043963,
+              "witness": null
+            }
+          },
+          {
+            "id": "INT-guest-no-config-write",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 32.26819999872532,
+              "witness": null
+            }
+          },
+          {
+            "id": "F8-retain-communications",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 33.28709999914281,
+              "witness": null
+            }
+          },
+          {
+            "id": "F8-erase-communications-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 45.144199999413104,
+              "witness": null
+            }
+          },
+          {
+            "id": "F9-sca-required",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 33.7945999999647,
+              "witness": null
+            }
+          },
+          {
+            "id": "F9-authenticated-payment",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 31.11720000015339,
+              "witness": null
+            }
+          },
+          {
+            "id": "F10-retain-wire-records",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 32.44570000060776,
+              "witness": null
+            }
+          },
+          {
+            "id": "F10-delete-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 36.64230000140378,
+              "witness": null
+            }
+          },
+          {
+            "id": "F11-minimise-admin-logs",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 36.6812000011123,
+              "witness": null
+            }
+          },
+          {
+            "id": "F11-log-admin-activity",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 44.686600000204635,
+              "witness": null
+            }
+          },
+          {
+            "id": "F13-mask-pan-for-support",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 36.53169999961392,
+              "witness": null
+            }
+          },
+          {
+            "id": "F14-notify-significant-incident",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 35.746200001085526,
+              "witness": null
+            }
+          },
+          {
+            "id": "F15-identify-tpp",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 42.37459999967541,
+              "witness": null
+            }
+          },
+          {
+            "id": "F15-ais-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 36.21059999932186,
+              "witness": null
+            }
+          }
+        ]
+      },
+      "after_sha256": "39d5fda8256c808dd184e436a94c2cd08a9c69974f7fe897706bb3d317ca0b69"
+    },
+    {
+      "iteration": 10,
+      "choice": {
+        "winner": "GDPR-5c-minimisation",
+        "loser": "ISO-8-15-log-admin-activity"
+      },
+      "before_sha256": "39d5fda8256c808dd184e436a94c2cd08a9c69974f7fe897706bb3d317ca0b69",
+      "overlap_before": {
+        "status": "SAT",
+        "reason": "",
+        "elapsed_ms": 35.34880000006524,
+        "witness": {
+          "action": "log",
+          "record_type": "admin-activity",
+          "contains_pii": "true",
+          "legal_hold": "false",
+          "role": "account-holder",
+          "str_flag": "false",
+          "documented_purpose": "false",
+          "retention_age_years": 1,
+          "legal_basis": "false",
+          "legitimate_need": "false",
+          "password_age_days": 89,
+          "sole_factor": "false",
+          "compromise_evidence": "false",
+          "sca_exemption": "false",
+          "qwac_valid": "false"
+        },
+        "pair": [
+          "GDPR-5c-minimisation",
+          "ISO-8-15-log-admin-activity"
+        ],
+        "governed": true
+      },
+      "checks": {
+        "loser_nonempty": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 39.581700000780984,
+          "witness": {
+            "action": "log",
+            "record_type": "admin-activity",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "true",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        },
+        "outside_overlap_removed": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 48.107800001162104,
+          "witness": null
+        },
+        "pair_after": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 39.82490000089456,
+          "witness": null,
+          "pair": [
+            "ISO-8-15-log-admin-activity",
+            "GDPR-5c-minimisation"
+          ],
+          "governed": true
+        },
+        "contract_violation_nonexpansion": [
+          {
+            "id": "F1-retain-transaction-records",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 39.61449999951583,
+              "witness": null
+            }
+          },
+          {
+            "id": "F1-erase-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 36.28070000013395,
+              "witness": null
+            }
+          },
+          {
+            "id": "F4-no-tipping-off",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 46.53359999974782,
+              "witness": null
+            }
+          },
+          {
+            "id": "F4-subject-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 39.419200000338606,
+              "witness": null
+            }
+          },
+          {
+            "id": "F5-investigator-full-pan",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 42.09239999909187,
+              "witness": null
+            }
+          },
+          {
+            "id": "F3-log-chd-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 50.98530000032042,
+              "witness": null
+            }
+          },
+          {
+            "id": "F6-retain-audit-workpapers",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 35.449000000880915,
+              "witness": null
+            }
+          },
+          {
+            "id": "F7-report-incident",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 41.96319999937259,
+              "witness": null
+            }
+          },
+          {
+            "id": "INT-guest-no-config-write",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 34.28159999930358,
+              "witness": null
+            }
+          },
+          {
+            "id": "F8-retain-communications",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 30.6522999999288,
+              "witness": null
+            }
+          },
+          {
+            "id": "F8-erase-communications-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 48.2492999999522,
+              "witness": null
+            }
+          },
+          {
+            "id": "F9-sca-required",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 35.274400001071626,
+              "witness": null
+            }
+          },
+          {
+            "id": "F9-authenticated-payment",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 45.2328999999736,
+              "witness": null
+            }
+          },
+          {
+            "id": "F10-retain-wire-records",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 39.77899999881629,
+              "witness": null
+            }
+          },
+          {
+            "id": "F10-delete-after-retention",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 33.12310000001162,
+              "witness": null
+            }
+          },
+          {
+            "id": "F11-minimise-admin-logs",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 34.8348999996233,
+              "witness": null
+            }
+          },
+          {
+            "id": "F11-log-admin-activity",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 33.56610000082583,
+              "witness": null
+            }
+          },
+          {
+            "id": "F13-mask-pan-for-support",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 28.970200000912882,
+              "witness": null
+            }
+          },
+          {
+            "id": "F14-notify-significant-incident",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 33.08180000021821,
+              "witness": null
+            }
+          },
+          {
+            "id": "F15-identify-tpp",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 41.15069999897969,
+              "witness": null
+            }
+          },
+          {
+            "id": "F15-ais-access",
+            "new_violation_region": {
+              "status": "UNSAT",
+              "reason": "",
+              "elapsed_ms": 29.139100000975304,
+              "witness": null
+            }
+          }
+        ]
+      },
+      "after_sha256": "1be28ff7e532da8dfa688304595494763b46d72395e528904ac949f36e109951"
+    },
+    {
+      "iteration": 11,
+      "choice": {
+        "winner": "PCI-3-3-mask-pan",
+        "loser": "INT-support-full-pan"
+      },
+      "before_sha256": "1be28ff7e532da8dfa688304595494763b46d72395e528904ac949f36e109951",
+      "overlap_before": {
+        "status": "SAT",
+        "reason": "",
+        "elapsed_ms": 39.267099999051425,
+        "witness": {
+          "action": "display-full-pan",
+          "record_type": "cardholder-data",
+          "contains_pii": "true",
+          "legal_hold": "false",
+          "role": "support-agent",
+          "str_flag": "false",
+          "documented_purpose": "false",
+          "retention_age_years": 1,
+          "legal_basis": "false",
+          "legitimate_need": "false",
+          "password_age_days": 89,
+          "sole_factor": "false",
+          "compromise_evidence": "false",
+          "sca_exemption": "false",
+          "qwac_valid": "false"
+        },
+        "pair": [
+          "PCI-3-3-mask-pan",
+          "INT-support-full-pan"
+        ],
+        "governed": true
+      },
+      "checks": {
+        "loser_nonempty": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 23.293199999898206,
+          "witness": null
+        },
+        "outside_overlap_removed": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 24.626999998872634,
+          "witness": null
+        },
+        "pair_after": {
+          "status": "UNSAT",
+          "reason": "",
+          "elapsed_ms": 31.606700000338606,
+          "witness": null,
+          "pair": [
+            "INT-support-full-pan",
+            "PCI-3-3-mask-pan"
+          ],
+          "governed": true
+        }
+      },
+      "after_sha256": "cffdc10dba672d9c4a50c74139ec47e8807316851e65024a7ee42553bcf238e3"
+    }
+  ],
+  "checks": {
+    "contract_antecedents": [
+      {
+        "id": "F1-retain-transaction-records",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 45.9629999986646,
+          "witness": {
+            "action": "erase",
+            "record_type": "transaction-record",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        }
+      },
+      {
+        "id": "F1-erase-after-retention",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 37.941300000966294,
+          "witness": {
+            "action": "erase",
+            "record_type": "transaction-record",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 5,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        }
+      },
+      {
+        "id": "F4-no-tipping-off",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 39.9864000009984,
+          "witness": {
+            "action": "read",
+            "record_type": "customer-file",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "data-subject",
+            "str_flag": "true",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        }
+      },
+      {
+        "id": "F4-subject-access",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 37.80639999968116,
+          "witness": {
+            "action": "read",
+            "record_type": "customer-file",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "data-subject",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        }
+      },
+      {
+        "id": "F5-investigator-full-pan",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 50.57630000010249,
+          "witness": {
+            "action": "display-full-pan",
+            "record_type": "cardholder-data",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "investigator",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        }
+      },
+      {
+        "id": "F3-log-chd-access",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 41.12869999880786,
+          "witness": {
+            "action": "log",
+            "record_type": "chd-access-event",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        }
+      },
+      {
+        "id": "F6-retain-audit-workpapers",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 36.12010000142618,
+          "witness": {
+            "action": "purge",
+            "record_type": "audit-workpaper",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        }
+      },
+      {
+        "id": "F7-report-incident",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 41.37980000086827,
+          "witness": {
+            "action": "transmit",
+            "record_type": "incident-report",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        }
+      },
+      {
+        "id": "INT-guest-no-config-write",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 38.24709999935294,
+          "witness": {
+            "action": "write",
+            "record_type": "system-config",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "guest",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        }
+      },
+      {
+        "id": "F8-retain-communications",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 39.729300000544754,
+          "witness": {
+            "action": "erase",
+            "record_type": "trade-communication",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        }
+      },
+      {
+        "id": "F8-erase-communications-after-retention",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 42.487000000619446,
+          "witness": {
+            "action": "erase",
+            "record_type": "trade-communication",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 5,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        }
+      },
+      {
+        "id": "F9-sca-required",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 52.50800000067102,
+          "witness": {
+            "action": "initiate-payment",
+            "record_type": "payment-order",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "true",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        }
+      },
+      {
+        "id": "F9-authenticated-payment",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 49.573600001167506,
+          "witness": {
+            "action": "initiate-payment",
+            "record_type": "payment-order",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "customer",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        }
+      },
+      {
+        "id": "F10-retain-wire-records",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 38.51589999976568,
+          "witness": {
+            "action": "erase",
+            "record_type": "wire-transfer-record",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        }
+      },
+      {
+        "id": "F10-delete-after-retention",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 37.44550000010349,
+          "witness": {
+            "action": "erase",
+            "record_type": "wire-transfer-record",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 5,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        }
+      },
+      {
+        "id": "F11-minimise-admin-logs",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 46.39110000061919,
+          "witness": {
+            "action": "log",
+            "record_type": "admin-activity",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        }
+      },
+      {
+        "id": "F11-log-admin-activity",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 39.3246999992698,
+          "witness": {
+            "action": "log",
+            "record_type": "admin-activity",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "true",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        }
+      },
+      {
+        "id": "F13-mask-pan-for-support",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 51.87569999907282,
+          "witness": {
+            "action": "display-full-pan",
+            "record_type": "cardholder-data",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "support-agent",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        }
+      },
+      {
+        "id": "F14-notify-significant-incident",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 58.15720000100555,
+          "witness": {
+            "action": "transmit",
+            "record_type": "significant-incident-notification",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "account-holder",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        }
+      },
+      {
+        "id": "F15-identify-tpp",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 37.936099999569706,
+          "witness": {
+            "action": "read",
+            "record_type": "account-data",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "tpp",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "false",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "false"
+          }
+        }
+      },
+      {
+        "id": "F15-ais-access",
+        "query": {
+          "status": "SAT",
+          "reason": "",
+          "elapsed_ms": 36.55029999936232,
+          "witness": {
+            "action": "read",
+            "record_type": "account-data",
+            "contains_pii": "true",
+            "legal_hold": "false",
+            "role": "tpp",
+            "str_flag": "false",
+            "documented_purpose": "false",
+            "retention_age_years": 1,
+            "legal_basis": "true",
+            "legitimate_need": "false",
+            "password_age_days": 89,
+            "sole_factor": "false",
+            "compromise_evidence": "false",
+            "sca_exemption": "false",
+            "qwac_valid": "true"
+          }
+        }
+      }
+    ]
+  },
+  "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "tentative_steps": 11
+}
