@@ -1,6 +1,6 @@
 # Logical prefilter of Stage 2 (validity-aware Boolean propagation)
 
-This folder holds `validity_screen.py`, the logical prefilter that Stage 2 uses (Section 4.1.6 of the thesis; Proposition S4.3(b) of the formal supplement). The Stage 2 scripts in `../Stage2_Main_Datasets_2026-12-03/scripts/` import it from this path, so the folder name must stay as it is.
+This folder holds `validity_screen.py`, the logical prefilter that Stage 2 uses (Section 4.1.6 of the thesis; Proposition B.3(b) in Appendix B of the thesis). The Stage 2 scripts in `../Stage2_Main_Datasets_2026-12-03/scripts/` import it from this path, so the folder name must stay as it is.
 
 ## What it does
 

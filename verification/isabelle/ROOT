@@ -1,0 +1,8 @@
+session PCProof_Thesis = HOL +
+  description "Machine-checked versions of the propositions of Appendix B of the PCProof thesis."
+  options [document = false, timeout = 300]
+  theories
+    Regions
+    Expr
+    Settled
+    Prefilter

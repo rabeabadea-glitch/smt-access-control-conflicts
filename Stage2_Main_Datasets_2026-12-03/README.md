@@ -4,10 +4,10 @@ Study of 3 December 2026 for the thesis (Sections 4.1.6, 5.3 and 5.6; Table 5.3 
 
 ## What Stage 2 is
 
-- **Necessary-equality filter** (`can_skip_exact` in `pcproof/verify.py`, Proposition S4.3(a) of the formal supplement): sets a pair aside
+- **Necessary-equality filter** (`can_skip_exact` in `pcproof/verify.py`, Proposition B.3(a) in Appendix B of the thesis; the scripts call it Proposition 4.3): sets a pair aside
   when the positive equalities that both conditions require give one attribute two different values.
 - **Logical prefilter** (`contradiction` in `../Validity_Aware_Screening_Experiment_2026-12-02/validity_screen.py`,
-  Proposition S4.3(b) of the formal supplement): Boolean propagation over the Permit condition, the Deny condition and the validity
+  Proposition B.3(b) in Appendix B of the thesis): Boolean propagation over the Permit condition, the Deny condition and the validity
   predicate, with every comparison an opaque atom; sets a pair aside when propagation reaches a contradiction.
 - Every pair that neither filter sets aside goes to Z3. Both filters are sound, so no conflict can be lost.
 

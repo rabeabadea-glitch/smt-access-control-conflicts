@@ -2,12 +2,14 @@
 
 Two checks added during the style revision of October 2026. The scripts are kept exactly as they were executed, so a few lines name the paths of the Linux container that ran them. Change those lines before running (listed below).
 
-## proof_checks: solver checks of the propositions in the formal supplement to Chapter 4 (Section 4.1.13 of the thesis)
+## proof_checks: solver checks of the propositions in Appendix B of the thesis (Section B.13)
+
+Lemma names and code comments in this folder use the earlier numbering Proposition 4.n, Theorem 4.1 and Equation 4.n, which is Proposition B.n, Theorem B.1 and Equation B.n of Appendix B.
 
 | File | What it does |
 |---|---|
-| `lemmas.py` | The 35 set-level steps of the proofs in the formal supplement to Chapter 4, each written as an SMT-LIB query whose `unsat` answer means the step holds |
-| `dags.py` | Uniqueness of the closed form (Equation S4.10 of the formal supplement) for every acyclic choice relation on 1 to 5 rules (1 + 3 + 25 + 543 + 29,281 = 29,853 relations) |
+| `lemmas.py` | The 35 set-level steps of the proofs in Appendix B of the thesis, each written as an SMT-LIB query whose `unsat` answer means the step holds |
+| `dags.py` | Uniqueness of the closed form (Equation B.10 in Appendix B of the thesis) for every acyclic choice relation on 1 to 5 rules (1 + 3 + 25 + 543 + 29,281 = 29,853 relations) |
 | `run.py` | Runs every lemma and every uniqueness script with Z3 (binary) and cvc5 (Python API) and writes `results.json` and the `.smt2` files in `smt/` |
 | `vacuity.py`, `controls.py` | Checks that the hypotheses of each lemma are satisfiable (no lemma holds vacuously) and that deliberately false variants are found false |
 | `results.json`, `vacuity.json`, `controls.json`, `*_28oct.log` | The outputs of the run of 28 October 2026 |
@@ -20,6 +22,18 @@ python run.py        # about 5 minutes; ends with ALL HOLD
 python vacuity.py
 python controls.py
 ```
+
+## isabelle: Isabelle/HOL proofs of the propositions in Appendix B of the thesis (Section B.13)
+
+The session `PCProof_Thesis` holds machine-checked versions of Propositions B.1 to B.7 and Theorem B.1 for the abstract model of Appendix B, and `negative_control/` holds three deliberately bad entries that the build must reject. Its own README maps every proposition to its theorem and lists what the model leaves out. It needs Isabelle2026; the main build takes about 15 seconds.
+
+```bash
+cd verification/isabelle
+bash check.sh                                  # ends with "Finished PCProof_Thesis"
+isabelle build -v -c -D negative_control       # must fail
+```
+
+On Windows, run `.\check.ps1` and `.\check.ps1 -NegativeControl` in PowerShell instead.
 
 ## rego_census: public Rego policies against the Rego profile (not reported in the thesis)
 

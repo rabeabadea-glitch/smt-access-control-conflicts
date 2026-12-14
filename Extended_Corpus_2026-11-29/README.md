@@ -113,7 +113,7 @@ Scenario B2 was run with the imported rule order plus 8 seeded shuffles. Rules, 
 | Pair selection | Accepted | Same decisions as the reference (Z3) |
 |---|---|---|
 | Listed (first conflicting pair in list order) | **5 of 9**; the 4 refusals all occur at the F12 chain ("repair would empty the internal rule") | 5 of 5 accepted |
-| **Settled winner (Proposition S4.6 of the formal supplement)** | **9 of 9** | **9 of 9** |
+| **Settled winner (Proposition B.6 in Appendix B of the thesis)** | **9 of 9** | **9 of 9** |
 
 **Why the listed order fails:**
 - When the list order makes the listed method resolve GDPR-15 vs the internal rule *before* AMLD-39 vs GDPR-15, the internal rule is cut by the full GDPR-15 region and becomes empty, so the repair is refused.

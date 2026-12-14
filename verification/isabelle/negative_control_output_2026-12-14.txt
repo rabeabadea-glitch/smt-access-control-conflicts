@@ -1,0 +1,70 @@
+Started at Mon Dec 14 13:41:15 GMT+3 2026 (polyml-5.9.2_x86_64_32-windows on Rabea)
+ISABELLE_TOOL_JAVA_OPTIONS="-Djava.awt.headless=true -Xms512m -Xmx4g -Xss16m"
+ISABELLE_BUILD_OPTIONS=""
+
+ML_PLATFORM="x86_64_32-windows"
+ML_HOME="/cygdrive/c/Users/rabea/Isabelle2026/contrib/polyml-5.9.2-6/x86_64_32-windows"
+ML_SYSTEM="polyml-5.9.2"
+ML_OPTIONS="--minheap 500 --enablegcsharing"
+
+Session Pure/Pure
+Session Misc/Tools
+Session HOL/HOL (main)
+Session Unsorted/Neg_Control
+Cleaned Neg_Control
+Running Neg_Control ...
+Neg_Control: theory Neg_Control.Neg
+Neg_Control: theory Neg_Control.NegPrefilter
+Neg_Control: theory Neg_Control.NegPrefilter 100% (1.700s cumulated time)
+Neg_Control: command "by" running for 21.910s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 23.923s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 25.937s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 27.944s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 29.954s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 31.954s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 33.963s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 35.974s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 37.984s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 39.990s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 41.994s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 43.998s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 46.003s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 48.015s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 50.016s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 52.028s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 54.032s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 56.040s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 58.052s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 60.065s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 62.080s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 64.093s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 66.106s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 68.116s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 70.122s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 72.128s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 74.131s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 76.137s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 78.149s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 80.149s (line 8 of theory "Neg_Control.Neg")
+Neg_Control: command "by" running for 82.100s (line 8 of theory "Neg_Control.Neg")
+Neg_Control FAILED (see also "isabelle build_log -H Error Neg_Control")
+*** Failed to apply initial proof method (line 8 of "~/Desktop/master degree/paper to publish/Full thesis/3_Research_Code_and_Evidence/Isabelle_Proofs_2026-12-14/negative_control/Neg.thy"):
+*** goal (1 subgoal):
+***  1. X ⊆ Dl ⟹
+***     X ⊆ Dl -
+***         Dw
+*** At command "by" (line 8 of "~/Desktop/master degree/paper to publish/Full thesis/3_Research_Code_and_Evidence/Isabelle_Proofs_2026-12-14/negative_control/Neg.thy")
+*** Failed to finish proof (line 31 of "~/Desktop/master degree/paper to publish/Full thesis/3_Research_Code_and_Evidence/Isabelle_Proofs_2026-12-14/negative_control/NegPrefilter.thy"):
+*** goal (1 subgoal):
+***  1. ⋀e es x.
+***        ⟦forced_first req (POr (e # es)) True; ∀x∈set req. peval σ x;
+***         x ∈ set es; peval σ x⟧
+***        ⟹ peval σ
+***            e
+*** At command "by" (line 31 of "~/Desktop/master degree/paper to publish/Full thesis/3_Research_Code_and_Evidence/Isabelle_Proofs_2026-12-14/negative_control/NegPrefilter.thy")
+*** Cheating requires interactive or quick_and_dirty mode!
+*** At command "sorry" (line 11 of "~/Desktop/master degree/paper to publish/Full thesis/3_Research_Code_and_Evidence/Isabelle_Proofs_2026-12-14/negative_control/Neg.thy")
+Unfinished session(s): Neg_Control
+
+Finished at Mon Dec 14 13:42:47 GMT+3 2026
+0:01:31 elapsed time

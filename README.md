@@ -19,7 +19,7 @@ This package holds the code, inputs, study scripts and raw outputs behind the re
 | `data/policies` | Cross-source regulatory corpus with its clause-to-rule mapping, and the named XACML artifacts (GEYSERS, KMarket, Continue-A) |
 | `results` | Raw outputs and summaries of every study; `results/earlier/prior_tool_comparison` holds the raw rows of the prior-tool comparison (Section 5.7.1) |
 | `tools` | Balana batch runner (`BalanaBatch.java`, Balana 1.2.24 jars) and the OPA 1.21.2 release record with checksums |
-| `verification` | Solver checks of the proofs in the formal supplement to Chapter 4 (Section 4.1.13), and a census of public Rego policies that the thesis does not report, with their own README |
+| `verification` | Solver checks and Isabelle/HOL proofs of the propositions in Appendix B of the thesis (Section B.13), and a census of public Rego policies that the thesis does not report, with their own README |
 
 ## Additional evidence (top-level folders)
 
